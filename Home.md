@@ -6,7 +6,7 @@
 * [Installation guide](Installation_guide)
 * [General recommendations](General_recommendations)
 * [List of applications](List_of_applications)
-* [Get involved](https://nixos.org/nixos/community.html)
+* [Get involved](Get_involved)
 
 ## Our community
 * Mailingliste: [nix-dev](https://lists.science.uu.nl/mailman/listinfo/nix-dev)
