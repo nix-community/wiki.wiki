@@ -1,0 +1,1 @@
+The content of this wiki is licensed under the [MIT](https://github.com/Mic92/nixos-wiki/blob/master/LICENSE) license.
