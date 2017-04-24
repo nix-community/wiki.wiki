@@ -5,6 +5,7 @@ http://unix.stackexchange.com/questions/tagged/nixos can also be used for questi
 ## Why is Nix written in C++ rather than a functional language like Haskell or OCaml, given the strong influence that functional programming has obviously had on Nix
 
 Mainly because Nix is intended to be lightweight, easy to learn and portable (zero dependencies).
+Since 24. April 2017 thanks to [Shea Levy](https://github.com/shlevy) and the [crowdfunding of 54 community members]( https://www.gofundme.com/htuafwrg/ ), nix does not have Perl as dependency anymore.
 
 ## How to keep build-time dependencies around / be able to rebuild while being offline?
 
