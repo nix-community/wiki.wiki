@@ -2,8 +2,21 @@ People do cool stuff with nix, this is an non-exhaustive overview
 
 * [nix-user-chroot]( https://github.com/lethalman/nix-user-chroot ) - install nix as an unpriviliged user on any system
 
+# Language specific Package helper
+
+* Go:
+  - [go2nix](https://github.com/kamilchm/go2nix)
+* Ruby:
+  - [bundix](https://github.com/manveru/bundix)
+* Node.js
+  - [node2nix](https://github.com/svanderburg/node2nix)
+  - [npm2nix](https://github.com/NixOS/npm2nix)
+* Python:
+  - [pip2nix](https://github.com/johbo/pip2nix)
+  - [pypi2nix](https://github.com/garbas/pypi2nix)
 
 # Extensions/Overlays/Sample Configuration for nixpkgs
 
 * [nixos-hardware]( https://github.com/NixOS/nixos-hardware/ ) - NixOS code snippets for dedicated hardware
 * [nixpkgs-mozilla](https://github.com/mozilla/nixpkgs-mozilla) - Overlay for firefox-dev and gecko packages
+
