@@ -113,30 +113,29 @@ $ nix-build --check -A ncdu
 
 There are many ways, one is the following:
 
-1) Create your <code>packages.nix</code> file with the packages you would like to have in your environment:
+1) Create a meta package called `userPackages` your `.config/nixpkgs/config.nix` file with the packages you would like to have in your environment:
 
 ```nix
   with (import <nixpkgs> {});
-  { inherit pkg1 pkg2 pkg3; }
+  {
+    packageOverrides = pkgs: with pkgs; {
+     userPackages = buildEnv {
+      inherit ((import <nixpkgs/nixos> {}).config.system.path)
+        pathsToLink ignoreCollisions postBuild;
+      extraOutputsToInstall = [ "man" ];
+      name = "user-packages";
+      paths = [ vim git wget ];
+    };
+  }
 ```
 
 2) Install all specified packages using this command:
 
 ```bash
-$ nix-env -f packages.nix -i
+$ nix-env -i userPackages -f '<nixpkgs>'
 ```
 
-With this approach, you can also choose to install only certain packages by specifying their attribute name like this:
-
-```bash
-$ nix-env -f packages.nix -iA pkg1
-```
-
-3) Install all the packages, and remove everything else by using the --remove-all (-r) switch
-
-```bash
-$ nix-env -f packages.nix -ir
-```
+Now you can add and remove packages from the `paths` list and rerun nix-env to update your user local packages.
 
 ## I've downloaded a binary, but I can't run it, what can I do?
 
