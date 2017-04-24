@@ -178,7 +178,7 @@ $ ./result/bin/mybinaryprogram
 
 ## What are channels and how they get updated?
 
-[https://github.com/NixOS/nixpkgs Nixpkgs] is the git repository containing all packages and nixos modules/expressions. Installing packages directly from Nixpkgs master branch is possible but a bit risky as git commits are merged into master before being heavily tested. That's where channels are useful.
+[Nixpkgs](https://github.com/NixOS/nixpkgs) is the git repository containing all packages and nixos modules/expressions. Installing packages directly from Nixpkgs master branch is possible but a bit risky as git commits are merged into master before being heavily tested. That's where channels are useful.
 
 A "channel" is a name for the latest "verified" git commits in Nixpkgs. Each channel has a different definition of what "verified" means. Each time a new git commit is verified, the channel declaring this verification gets updated. Contrary to an user of the git master branch, a channel user will benefit both from verified commits and binary packages from the binary cache.
 
