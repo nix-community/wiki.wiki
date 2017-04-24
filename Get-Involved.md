@@ -26,7 +26,7 @@ stdenv.mkDerivation rec {
   # ....
   meta = with stdenv.lib; {
     # ...
-    maintainers = with maintainers; [ eelco <your-nick> ];
+    maintainers = with maintainers; [ eelco your-nick ]; # replace your-nick with your real nick
     platforms = platforms.all;
   };
 }
