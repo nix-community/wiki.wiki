@@ -184,17 +184,17 @@ A "channel" is a name for the latest "verified" git commits in Nixpkgs. Each cha
 
 Channels are reified as git branches in the [https://github.com/NixOS/nixpkgs-channels nixpkgs-channels repository] and as disk images in the [https://nixos.org/channels/ channels webpage]. There are several channels, each with its own use case and verification phase:
 
-*`nixos-unstable`
-  - Use this when you want the latest package and module versions while still benefiting from the binary cache. You can use this channel on non-NixOS systems. This channel corresponds to NixOS’s main development branch, and may thus see radical changes between channel updates. This channel is not recommended for production systems.
-  - this channel is updated depending on [release.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release.nix) and [release-lib.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-lib.nix)
-*`nixos-unstable-small`
-  - This channel is identical to `nixos-unstable` described above, except that this channel contains fewer binary packages. This means the channel gets updated faster than `nixos-unstable` (for instance, when a critical security patch is committed to NixOS’s source tree). However, the binary cache may contain less binary packages and thus using this channel may require building more packages from source than `nixos-unstable`. This channel is mostly intended for server environments and as such contains few GUI applications.
-  - this channel is updated depending on [release-small.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-small.nix) and [release-lib.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-lib.nix)
-*`nixos-''YY''.''MM''` (where `''YY''` is a 2-digit year and `'MM'` is a 2-digit month, such as [`nixos-17.03`](https://nixos.org/channels/nixos-15.09/))
- - These channels are called ''stable'' and only get conservative bug fixes and package upgrades. For instance, a channel update may cause the Linux kernel on your system to be upgraded from 3.4.66 to 3.4.67 (a minor bug fix), but not from 3.4.x to 3.11.x (a major change that has the potential to break things). Stable channels are generally maintained until the next stable branch is created.
- - this channel is updated depending on [release.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release.nix) and [release-lib.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-lib.nix)
-*`nixos-''YY''.''MM''-small` (where `''YY''` is a 2-digit year and `'MM'` is a 2-digit month, such as (nixos-15.09-small)[https://nixos.org/channels/nixos-15.09-small/])
-  - The difference between `nixos-''YY''.''MM''-small` and `nixos-''YY''.''MM''` is the name as the one between `nixos-unstable-small` and `nixos-unstable` (see above)
+* `nixos-unstable`
+  - **description** Use this when you want the latest package and module versions while still benefiting from the binary cache. You can use this channel on non-NixOS systems. This channel corresponds to NixOS’s main development branch, and may thus see radical changes between channel updates. This channel is not recommended for production systems.
+  - **definition** this channel is updated depending on [release.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release.nix) and [release-lib.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-lib.nix)
+* `nixos-unstable-small`
+  - **description** This channel is identical to `nixos-unstable` described above, except that this channel contains fewer binary packages. This means the channel gets updated faster than `nixos-unstable` (for instance, when a critical security patch is committed to NixOS’s source tree). However, the binary cache may contain less binary packages and thus using this channel may require building more packages from source than `nixos-unstable`. This channel is mostly intended for server environments and as such contains few GUI applications.
+  - **definition** this channel is updated depending on [release-small.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-small.nix) and [release-lib.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-lib.nix)
+* `nixos-''YY''.''MM''` (where `''YY''` is a 2-digit year and `'MM'` is a 2-digit month, such as [`nixos-17.03`](https://nixos.org/channels/nixos-15.09/))
+  - **description** These channels are called ''stable'' and only get conservative bug fixes and package upgrades. For instance, a channel update may cause the Linux kernel on your system to be upgraded from 3.4.66 to 3.4.67 (a minor bug fix), but not from 3.4.x to 3.11.x (a major change that has the potential to break things). Stable channels are generally maintained until the next stable branch is created.
+  - **definition** this channel is updated depending on [release.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release.nix) and [release-lib.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-lib.nix)
+* `nixos-''YY''.''MM''-small` (where `''YY''` is a 2-digit year and `'MM'` is a 2-digit month, such as [nixos-15.09-small](https://nixos.org/channels/nixos-15.09-small/))
+  - **description** The difference between `nixos-''YY''.''MM''-small` and `nixos-''YY''.''MM''` is the name as the one between `nixos-unstable-small` and `nixos-unstable` (see above)
 
 Channel update works as follows:
 
@@ -222,15 +222,16 @@ First try to update the local nixpkgs expressions with <code>nix-channel --updat
 
 If that fails you can update the url in the nix expression yourself. [https://nixos.org/wiki/FAQ#How_do_I_know_where.27s_nixpkgs_channel_located_and_at_which_commit.3F Navigate to your channel's expressions] and find the package in one of the subdirectories. Edit the respective <code>default.nix</code> file by altering the <code>url</code> and <code>sha256</code>. You can use <code>nix-prefetch-url url</code> to get the SHA-256 hash of source distributions.
 If the shell complains that you do not have write privileges for the file system, you will have to enable them.
-```
- # start a new shell with a private mount namespace (Linux-only)
- sudo unshare -m bash
- # remount the filesystem with write privileges (as root)
- mount -o remount,rw /nix/store
- # update the file
- nano <PATH_TO_PACKAGE>/default.nix
- # exit to shell where /nix/store is still mounted read-only
- exit
+
+```bash
+# start a new shell with a private mount namespace (Linux-only)
+$ sudo unshare -m bash
+# remount the filesystem with write privileges (as root)
+$ mount -o remount,rw /nix/store
+# update the file
+$ nano <PATH_TO_PACKAGE>/default.nix
+# exit to shell where /nix/store is still mounted read-only
+$ exit
 ```
 Be sure to [https://github.com/NixOS/nixpkgs/issues report the incorrect url] or [https://github.com/NixOS/nixpkgs/pulls fix it yourself].
 
