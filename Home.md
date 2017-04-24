@@ -3,10 +3,10 @@
 ## The distribution
 * [NixOS](NixOS)
 * [Frequently asked questions](FAQ)
-* [Installation guide](Installation_guide)
-* [General recommendations](General_recommendations)
-* [List of applications](List_of_applications)
-* [Get involved](Get_Involved)
+* [Installation guide](Installation-guide)
+* [General recommendations](General-recommendations)
+* [List of applications](List-of-applications)
+* [Get involved](Get-Involved)
 
 ## Our community
 * Mailingliste: [nix-dev](https://lists.science.uu.nl/mailman/listinfo/nix-dev)
