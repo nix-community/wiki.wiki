@@ -182,7 +182,7 @@ $ ./result/bin/mybinaryprogram
 
 A "channel" is a name for the latest "verified" git commits in Nixpkgs. Each channel has a different definition of what "verified" means. Each time a new git commit is verified, the channel declaring this verification gets updated. Contrary to an user of the git master branch, a channel user will benefit both from verified commits and binary packages from the binary cache.
 
-Channels are reified as git branches in the [https://github.com/NixOS/nixpkgs-channels nixpkgs-channels repository] and as disk images in the [https://nixos.org/channels/ channels webpage]. There are several channels, each with its own use case and verification phase:
+Channels are reified as git branches in the [nixpkgs-channels repository](https://github.com/NixOS/nixpkgs-channels) and as disk images in the [channels webpage](https://nixos.org/channels/). There are several channels, each with its own use case and verification phase:
 
 * `nixos-unstable`
   - **description** Use this when you want the latest package and module versions while still benefiting from the binary cache. You can use this channel on non-NixOS systems. This channel corresponds to NixOS’s main development branch, and may thus see radical changes between channel updates. This channel is not recommended for production systems.
@@ -210,17 +210,17 @@ You can checkout the nixpkgs git and reset it to a particular commit of a channe
 
 ## How do I know where's nixpkgs channel located and at which commit?
 
-First <code>echo $NIX_PATH</code> to see where nix looks for the expressions. Note that nix-env uses ~/.nix-defexpr regardless of $NIX_PATH.
+First `echo $NIX_PATH` to see where nix looks for the expressions. Note that nix-env uses ~/.nix-defexpr regardless of $NIX_PATH.
 
-If you want to know where <nixpkgs> is located: <code>nix-instantiate --find-file nixpkgs</code>
+If you want to know where <nixpkgs> is located: `nix-instantiate --find-file nixpkgs`
 
 To know the commit, open the .version-suffix file in the nixpkgs location. The hash after the dot is the git commit.
 
 ## An error occurs while fetching sources from an url, how do I fix it?
 
-First try to update the local nixpkgs expressions with <code>nix-channel --update</code> (these describe where to download sources from and how to build them). Try your build again and the url might have already been correctly updated for the package in question. You can also subscribe the unstable channel (which includes the most up-to-date expressions) with <code>nix-channel --add http://nixos.org/channels/nixpkgs-unstable</code>, update and try the build again.
+First try to update the local nixpkgs expressions with `nix-channel --update` (these describe where to download sources from and how to build them). Try your build again and the url might have already been correctly updated for the package in question. You can also subscribe the unstable channel (which includes the most up-to-date expressions) with `nix-channel --add http://nixos.org/channels/nixpkgs-unstable`, update and try the build again.
 
-If that fails you can update the url in the nix expression yourself. [https://nixos.org/wiki/FAQ#How_do_I_know_where.27s_nixpkgs_channel_located_and_at_which_commit.3F Navigate to your channel's expressions] and find the package in one of the subdirectories. Edit the respective <code>default.nix</code> file by altering the <code>url</code> and <code>sha256</code>. You can use <code>nix-prefetch-url url</code> to get the SHA-256 hash of source distributions.
+If that fails you can update the url in the nix expression yourself. [Navigate to your channel's expressions](https://nixos.org/wiki/FAQ#How_do_I_know_where.27s_nixpkgs_channel_located_and_at_which_commit.3F) and find the package in one of the subdirectories. Edit the respective `default.nix` file by altering the `url` and `sha256`. You can use `nix-prefetch-url url` to get the SHA-256 hash of source distributions.
 If the shell complains that you do not have write privileges for the file system, you will have to enable them.
 
 ```bash
@@ -233,7 +233,8 @@ $ nano <PATH_TO_PACKAGE>/default.nix
 # exit to shell where /nix/store is still mounted read-only
 $ exit
 ```
-Be sure to [https://github.com/NixOS/nixpkgs/issues report the incorrect url] or [https://github.com/NixOS/nixpkgs/pulls fix it yourself].
+
+Be sure to [report the incorrect url](https://github.com/NixOS/nixpkgs/issues) or [fix it yourself](https://github.com/NixOS/nixpkgs/pulls).
 
 # How do I know the sha256 to use with fetchgit/fetchsvn/fetchbzr/fetchcvs?
 
