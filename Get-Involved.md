@@ -7,13 +7,33 @@ Development in NixOS primarily driven by the work in [nixpkgs on github](https:/
 ## Report Issues
 Any issue can be reported in the nixpkgs issue-tracker [on github](https://github.com/nixos/nixpkgs/issues). Keep in mind that all work on nixpkgs is being done by volunteers and you cannot expect a quick response and solution for all problems you may face. In general Pull-Requests have a much shorter round-trip-time.
 
-## Create Pull-Requests
+## Create pull requests
 If you want to see your package being provided by a channel, creating an issue
-will most likely not enough. It is up to you to create a [nix package description](Creating_a_package) in nixpkgs and create a Pull-Request in the nixpkgs repository.
+will most likely not enough. It is up to you to create a [nix package description](Creating_a_package) in nixpkgs and create a pull request in the nixpkgs repository.
 
 ## Becoming a nixpkgs maintainer
-[`sed 's/arch/Nix/i' https://wiki.archlinux.org/index.php/Getting_involved#How_can_I_become_an_Arch_Developer.3F`](https://wiki.archlinux.org/index.php/Getting_involved#How_can_I_become_an_Arch_Developer.3F)
+There are two types of maintainer: Members of the NixOS organization and package/module maintainer.
 
+Members of the NixOS organization have direct access to the [nixpkgs](https://github.com/Nixos/nixpkgs) 
+and can therefor can merge [pull requests](Create-pull-requests).
+
+Everybody can become a package maintainer by adding itself to `maintainers` attribute in the meta section of a package. Therefor first add your nick handle (preferable your GitHub username) to [lib/maintainer.nix](https://github.com/NixOS/nixpkgs/blob/master/lib/maintainers.nix#L3) and reference the said handle within the package:
+
+```nix
+{ stdenv, fetchurl }:
+stdenv.mkDerivation rec {
+  name = "hello-2.10"; 
+  # ....
+  meta = with stdenv.lib; {
+    # ...
+    maintainers = with maintainers; [ eelco <your-nick> ];
+    platforms = platforms.all;
+  };
+}
+```
+
+There can be multiple maintainers per package. Maintainers will receive emails from [Hydra](Hydra) when package builds enters a failed state and they are notified by the [Github Mentions Bot](https://github.com/mention-bot).
+They do not have special privileges as everybody can suggest updates and modifications to any package. However they might be consulted by Nixos members for testing and as a domain experts, when somebody else make a change to a package.
 
 # Communicate with like-minded
 
