@@ -139,7 +139,7 @@ Now you can add and remove packages from the `paths` list and rerun nix-env to u
 
 ## I've downloaded a binary, but I can't run it, what can I do?
 
-It probably just needs to know where to find the libraries it needs. You can write a simpler wrapper which sets `LD_LIBRARY_PATH` appropriately and installs it:
+It probably just needs to know where to find the libraries it needs. You can use [patchelf](https://nixos.org/patchelf.html) to set the library path and dynamic linker appropriately:
 
 ```nix
 # mybinaryprogram.nix:
@@ -158,8 +158,10 @@ It probably just needs to know where to find the libraries it needs. You can wri
       installPhase = ''
         mkdir -p $out/bin
         cp ${./mybinaryprogram} $out/bin/mybinaryprogram
-        wrapProgram $out/bin/mybinaryprogram \
-          --prefix LD_LIBRARY_PATH : "${libPath}"
+        patchelf \
+          --set-interpreter "$(< "$NIX_CC/nix-support/dynamic-linker")" \
+          --set-rpath "${libPath}" \
+          $out/bin/mybinaryprogram
       '';
   }
 ```
