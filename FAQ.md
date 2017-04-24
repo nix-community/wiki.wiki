@@ -190,20 +190,20 @@ Channels are reified as git branches in the [https://github.com/NixOS/nixpkgs-ch
 * `nixos-unstable-small`
   - **description** This channel is identical to `nixos-unstable` described above, except that this channel contains fewer binary packages. This means the channel gets updated faster than `nixos-unstable` (for instance, when a critical security patch is committed to NixOS’s source tree). However, the binary cache may contain less binary packages and thus using this channel may require building more packages from source than `nixos-unstable`. This channel is mostly intended for server environments and as such contains few GUI applications.
   - **definition** this channel is updated depending on [release-small.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-small.nix) and [release-lib.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-lib.nix)
-* `nixos-''YY''.''MM''` (where `''YY''` is a 2-digit year and `'MM'` is a 2-digit month, such as [`nixos-17.03`](https://nixos.org/channels/nixos-15.09/))
-  - **description** These channels are called ''stable'' and only get conservative bug fixes and package upgrades. For instance, a channel update may cause the Linux kernel on your system to be upgraded from 3.4.66 to 3.4.67 (a minor bug fix), but not from 3.4.x to 3.11.x (a major change that has the potential to break things). Stable channels are generally maintained until the next stable branch is created.
+* `nixos-YY.MM` (where `YY` is a 2-digit year and `MM` is a 2-digit month, such as [`nixos-17.03`](https://nixos.org/channels/nixos-15.09/))
+  - **description** These channels are called **stable** and only get conservative bug fixes and package upgrades. For instance, a channel update may cause the Linux kernel on your system to be upgraded from 3.4.66 to 3.4.67 (a minor bug fix), but not from 3.4.x to 3.11.x (a major change that has the potential to break things). Stable channels are generally maintained until the next stable branch is created.
   - **definition** this channel is updated depending on [release.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release.nix) and [release-lib.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-lib.nix)
-* `nixos-''YY''.''MM''-small` (where `''YY''` is a 2-digit year and `'MM'` is a 2-digit month, such as [nixos-15.09-small](https://nixos.org/channels/nixos-15.09-small/))
-  - **description** The difference between `nixos-''YY''.''MM''-small` and `nixos-''YY''.''MM''` is the name as the one between `nixos-unstable-small` and `nixos-unstable` (see above)
+* `nixos-YY.MM-small` (where `YY` is a 2-digit year and `MM` is a 2-digit month, such as [nixos-15.09-small](https://nixos.org/channels/nixos-15.09-small/))
+  - **description** The difference between `nixos-YY.MM-small` and `nixos-YY.MM` is the name as the one between `nixos-unstable-small` and `nixos-unstable` (see above)
 
 Channel update works as follows:
 
-# Each channel has a particular job at **hydra.nixos.org** which must succeed:
-## For nixos: the trunk-combined [tested](http://hydra.nixos.org/job/nixos/trunk-combined/tested) job, which contains some automated nixos tests.
-## For nixos-small: the unstable-small [tested](http://hydra.nixos.org/job/nixos/unstable-small/tested) job.
-## For nixpkgs: the trunk [unstable](http://hydra.nixos.org/job/nixpkgs/trunk/unstable) job, which contains some critical release packages.
-# Once the job succeeds at a particular nixpkgs commit, **cache.nixos.org** will download binaries from **hydra.nixos.org**.
-# Once the above download completes, the channel updates.
+1. Each channel has a particular job at **hydra.nixos.org** which must succeed:
+  - For nixos: the trunk-combined [tested](http://hydra.nixos.org/job/nixos/trunk-combined/tested) job, which contains some automated nixos tests.
+  - For nixos-small: the unstable-small [tested](http://hydra.nixos.org/job/nixos/unstable-small/tested) job.
+  - For nixpkgs: the trunk [unstable](http://hydra.nixos.org/job/nixpkgs/trunk/unstable) job, which contains some critical release packages.
+2. Once the job succeeds at a particular nixpkgs commit, **cache.nixos.org** will download binaries from **hydra.nixos.org**.
+3. Once the above download completes, the channel updates.
 
 
 You can checkout the nixpkgs git and reset it to a particular commit of a channel. This will not affect your access to the binary cache.
