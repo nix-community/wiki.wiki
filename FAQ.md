@@ -10,10 +10,13 @@ Mainly because Nix is intended to be lightweight, easy to learn and portable (ze
 
 ```nix
 # /etc/nixos/configuration.nix:
-nix.extraOptions = ''
+{ config, pkgs, lib, ... }:
+{
+  nix.extraOptions = ''
     gc-keep-outputs = true
     gc-keep-derivations = true
-'';
+  '';
+}
 ```
 
 Check 'man configuration.nix' for these options. Rebuild for these options to take effect:
