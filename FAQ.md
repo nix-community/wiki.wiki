@@ -20,19 +20,19 @@ Mainly because Nix is intended to be lightweight, easy to learn and portable (ze
 ```
 
 Check 'man configuration.nix' for these options. Rebuild for these options to take effect:
-```
-  nixos-rebuild switch
+```bash
+  $ nixos-rebuild switch
 ```
 List all store paths that form the system closure and realise them:
 
-```
+```bash
   $ nix-store -qR $(nix-instantiate /etc/nixos/nixos -A system) | xargs nix-store -r
   warning: you did not specify `--add-root'; the result might be removed by the garbage collector
   ...
   <build output and list of successfully realised paths>
 ```
 Repeat for your user and further profiles:
-```
+```bash
   $ nix-store -qR ~/.nix-profile |xargs nix-store -r
 ```
 
@@ -40,9 +40,9 @@ The warning can be ignored for profiles that are listed/linked in /nix/var/nix/p
 
 Consult man pages of nix-store and nix-instantiate for further information.
 
-== Why <hash>-<name> instead of <name>-<hash>? ==
+## Why <hash>-<name> instead of <name>-<hash>?
 
-For the rare cases where we have to dig into the /nix/store it is more practical to keep in mind the first few letters at the beginning than finding a package by name.  In addition, the hash is printed by Nix commands. If you still wonder why, run "<code>ls -1 /nix/store | sort -R -t - -k 2 | less</code>" in your shell.
+For the rare cases where we have to dig into the /nix/store it is more practical to keep in mind the first few letters at the beginning than finding a package by name.  In addition, the hash is printed by Nix commands. If you still wonder why, run `ls -1 /nix/store | sort -R -t - -k 2 | less</code>` in your shell.
 
 This is what might happen if you don't garbage collect frequently, or if you are testing compilation variants:
 
@@ -58,13 +58,11 @@ This is what might happen if you don't garbage collect frequently, or if you are
   xvs7y09jf7j48p6l0p87iypgpq470jqw-nixos-build-vms/
 ```
 
-=
-
 ## I've updated my channel and something is broken, how can I rollback to an earlier channel? ==
 
 View the available generations of your channel:
 
-```
+```bash
 $ nix-env --list-generations -p /nix/var/nix/profiles/per-user/root/channels
 18   2014-04-17 09:16:28
 19   2014-06-13 10:31:24 
@@ -73,22 +71,21 @@ $ nix-env --list-generations -p /nix/var/nix/profiles/per-user/root/channels
 
 To rollback to the previous generation:
 
-```
+```bash
 $ nix-env --rollback -p /nix/var/nix/profiles/per-user/root/channels
 switching from generation 20 to 19
 ```
 
 To switch to a particular generation:
 
-
-```
+```bash
 $ nix-env --switch-generation 18 -p /nix/var/nix/profiles/per-user/root/channels
 switching from generation 20 to 18
 ```
 
 ## I'm working on a new package, how can I build it without adding it to nixpkgs?
 
-```
+```bash
 $ nix-build -E 'with import <nixpkgs> { }; callPackage ./mypackage.nix { }'
 ```
 
@@ -99,50 +96,50 @@ You can replace callPackage with callPackage_i686 to build the 32-bit version of
 
 To build a package with -O0 and -g, and without stripping debug symbols use:
 
-```
+```bash
   $ nix-build -E 'with import <nixpkgs> { }; enableDebugging fooPackage'
 ```
 
-== How can I force a rebuild from source even without modifying the nix expression? ==
+## How can I force a rebuild from source even without modifying the nix expression?
 
 As root you can run nix-build with the --check flag:
 
-```
-/root/nixpkgs $ nix-build --check -A ncdu
+```bash
+$ nix-build --check -A ncdu
 ```
 
-== How can I manage software with nix-env like with configuration.nix? ==
+## How can I manage software with nix-env like with configuration.nix? 
 
 There are many ways, one is the following:
 
 1) Create your <code>packages.nix</code> file with the packages you would like to have in your environment:
 
-```
+```nix
   with (import <nixpkgs> {});
-  { inherit pkg1 pkg2 ....; }
+  { inherit pkg1 pkg2 pkg3; }
 ```
 
 2) Install all specified packages using this command:
 
-```
+```bash
 $ nix-env -f packages.nix -i
 ```
 
 With this approach, you can also choose to install only certain packages by specifying their attribute name like this:
 
-```
+```bash
 $ nix-env -f packages.nix -iA pkg1
 ```
 
 3) Install all the packages, and remove everything else by using the --remove-all (-r) switch
 
-```
+```bash
 $ nix-env -f packages.nix -ir
 ```
 
 ## I've downloaded a binary, but I can't run it, what can I do?
 
-It probably just needs to know where to find the libraries it needs. You can write a simpler wrapper which sets LD_LIBRARY_PATH appropriately and installs it:
+It probably just needs to know where to find the libraries it needs. You can write a simpler wrapper which sets `LD_LIBRARY_PATH` appropriately and installs it:
 
 ```nix
 # mybinaryprogram.nix:
@@ -169,14 +166,14 @@ It probably just needs to know where to find the libraries it needs. You can wri
 
 This can be built with:
 
-```
-  $ nix-build mybinaryprogram.nix
+```bash
+$ nix-build mybinaryprogram.nix
 ```
 
 And run with:
 
-```
-  $ ./result/bin/mybinaryprogram
+```bash
+$ ./result/bin/mybinaryprogram
 ```
 
 ## What are channels and how they get updated?
@@ -188,23 +185,16 @@ A "channel" is a name for the latest "verified" git commits in Nixpkgs. Each cha
 Channels are reified as git branches in the [https://github.com/NixOS/nixpkgs-channels nixpkgs-channels repository] and as disk images in the [https://nixos.org/channels/ channels webpage]. There are several channels, each with its own use case and verification phase:
 
 *`nixos-unstable`
-*;description
-*:Use this when you want the latest package and module versions while still benefiting from the binary cache. You can use this channel on non-NixOS systems. This channel corresponds to NixOS’s main development branch, and may thus see radical changes between channel updates. This channel is not recommended for production systems.
-*;definition
-*:this channel is updated depending on [https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release.nix release.nix] and [https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-lib.nix release-lib.nix]
-*<code>nixos-unstable-small</code>
-*;description
-*:This channel is identical to <code>nixos-unstable</code> described above, except that this channel contains fewer binary packages. This means the channel gets updated faster than <code>nixos-unstable</code> (for instance, when a critical security patch is committed to NixOS’s source tree). However, the binary cache may contain less binary packages and thus using this channel may require building more packages from source than <code>nixos-unstable</code>. This channel is mostly intended for server environments and as such contains few GUI applications.
-*;definition
-*:this channel is updated depending on [https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-small.nix release-small.nix] and [https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-lib.nix release-lib.nix]
-*<code>nixos-''YY''.''MM''</code> (where <code>''YY''</code> is a 2-digit year and <code>'MM'</code> is a 2-digit month, such as [https://nixos.org/channels/nixos-15.09/ <code>nixos-15.09</code>])
-*;description
-*:These channels are called ''stable'' and only get conservative bug fixes and package upgrades. For instance, a channel update may cause the Linux kernel on your system to be upgraded from 3.4.66 to 3.4.67 (a minor bug fix), but not from 3.4.x to 3.11.x (a major change that has the potential to break things). Stable channels are generally maintained until the next stable branch is created.
-*;definition
-*:this channel is updated depending on [https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release.nix release.nix] and [https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-lib.nix release-lib.nix]
-*<code>nixos-''YY''.''MM''-small</code> (where <code>''YY''</code> is a 2-digit year and <code>'MM'</code> is a 2-digit month, such as [https://nixos.org/channels/nixos-15.09-small/ <code>nixos-15.09-small</code>])
-*;description
-*:The difference between `nixos-''YY''.''MM''-small` and `nixos-''YY''.''MM''` is the name as the one between `nixos-unstable-small` and `nixos-unstable` (see above)
+  - Use this when you want the latest package and module versions while still benefiting from the binary cache. You can use this channel on non-NixOS systems. This channel corresponds to NixOS’s main development branch, and may thus see radical changes between channel updates. This channel is not recommended for production systems.
+  - this channel is updated depending on [release.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release.nix) and [release-lib.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-lib.nix)
+*`nixos-unstable-small`
+  - This channel is identical to `nixos-unstable` described above, except that this channel contains fewer binary packages. This means the channel gets updated faster than `nixos-unstable` (for instance, when a critical security patch is committed to NixOS’s source tree). However, the binary cache may contain less binary packages and thus using this channel may require building more packages from source than `nixos-unstable`. This channel is mostly intended for server environments and as such contains few GUI applications.
+  - this channel is updated depending on [release-small.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-small.nix) and [release-lib.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-lib.nix)
+*`nixos-''YY''.''MM''` (where `''YY''` is a 2-digit year and `'MM'` is a 2-digit month, such as [`nixos-17.03`](https://nixos.org/channels/nixos-15.09/))
+ - These channels are called ''stable'' and only get conservative bug fixes and package upgrades. For instance, a channel update may cause the Linux kernel on your system to be upgraded from 3.4.66 to 3.4.67 (a minor bug fix), but not from 3.4.x to 3.11.x (a major change that has the potential to break things). Stable channels are generally maintained until the next stable branch is created.
+ - this channel is updated depending on [release.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release.nix) and [release-lib.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/top-level/release-lib.nix)
+*`nixos-''YY''.''MM''-small` (where `''YY''` is a 2-digit year and `'MM'` is a 2-digit month, such as (nixos-15.09-small)[https://nixos.org/channels/nixos-15.09-small/])
+  - The difference between `nixos-''YY''.''MM''-small` and `nixos-''YY''.''MM''` is the name as the one between `nixos-unstable-small` and `nixos-unstable` (see above)
 
 Channel update works as follows:
 
@@ -244,11 +234,14 @@ If the shell complains that you do not have write privileges for the file system
 ```
 Be sure to [https://github.com/NixOS/nixpkgs/issues report the incorrect url] or [https://github.com/NixOS/nixpkgs/pulls fix it yourself].
 
-== How do I know the sha256 to use with fetchgit? ==
+# How do I know the sha256 to use with fetchgit/fetchsvn/fetchbzr/fetchcvs?
 
-The easiest trick is to put a fake sha256, like do <code>echo foo|sha256sum</code> in the shell and copy the resulting sha256. Now build your package, then Nix will fail to verify the downloaded git but will tell you the expected sha256.
+Install `nix-prefetch-scripts` and use the corresponding nix prefetch helper.
+For instance to get the checksum of a git repository use:
 
-Please note that you must not use the sha256 of any existing derivation.
+```
+$ nix-prefetch-git https://git.zx2c4.com/password-store
+```
 
 ## Should I use http://hydra.nixos.org/ as a binary cache?
 Short answer: no.
@@ -258,9 +251,9 @@ So, if the channel is way behind, you may see recommendations to add http://hydr
 
 Unfortunately, due to poor caching, http://hydra.nixos.org/ needs to calculate what is available ''every time'' you ask about substitutes, so using it regularly as a cache will slow down the build machines.
 
-Thus, the recommended configuration is to '''not''' put http://hydra.nixos.org/ in any config file or automated script.
+Thus, the recommended configuration is to **not** put http://hydra.nixos.org/ in any config file or automated script.
 But if you are working on nixpkgs master, then the binary cache provided by Hydra can be very helpful. In such a case,
-you can add the Hydra cache to the trusted binary caches in nix.conf or configuration.nix, restart the Nix daemon, and use <code>--option extra-binary-caches http://hydra.nixos.org/</code> in whatever commands are convenient.
+you can add the Hydra cache to the trusted binary caches in nix.conf or configuration.nix, restart the Nix daemon, and use `--option extra-binary-caches http://hydra.nixos.org/` in whatever commands are convenient.
 
 ## I'm trying to install NixOS but my Wifi isn't working and I don't have an ethernet port
 
