@@ -59,7 +59,7 @@ This is what might happen if you don't garbage collect frequently, or if you are
   xvs7y09jf7j48p6l0p87iypgpq470jqw-nixos-build-vms/
 ```
 
-## I've updated my channel and something is broken, how can I rollback to an earlier channel? ==
+## I've updated my channel and something is broken, how can I rollback to an earlier channel?
 
 View the available generations of your channel:
 
