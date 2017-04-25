@@ -41,7 +41,7 @@ The warning can be ignored for profiles that are listed/linked in /nix/var/nix/p
 
 Consult man pages of nix-store and nix-instantiate for further information.
 
-## Why <hash>-<name> instead of <name>-<hash>?
+## Why \<hash>-\<name> instead of \<name>-\<hash>?
 
 For the rare cases where we have to dig into the /nix/store it is more practical to keep in mind the first few letters at the beginning than finding a package by name.  In addition, the hash is printed by Nix commands. If you still wonder why, run `ls -1 /nix/store | sort -R -t - -k 2 | less</code>` in your shell.
 
@@ -59,7 +59,7 @@ This is what might happen if you don't garbage collect frequently, or if you are
   xvs7y09jf7j48p6l0p87iypgpq470jqw-nixos-build-vms/
 ```
 
-## I've updated my channel and something is broken, how can I rollback to an earlier channel? ==
+## I've updated my channel and something is broken, how can I rollback to an earlier channel?
 
 View the available generations of your channel:
 
@@ -176,6 +176,38 @@ And run with:
 
 ```bash
 $ ./result/bin/mybinaryprogram
+```
+
+Another possibility is using a FHS-compatible Sandbox with [buildFHSUserEnv](https://nixos.org/nixpkgs/manual/#sec-fhs-environments)
+
+```nix
+#fhsUser.nix
+{ pkgs ? import <nixpkgs> {} }:
+
+(pkgs.buildFHSUserEnv {
+  name = "example-env";
+  targetPkgs = pkgs: with pkgs; [
+    coreutils
+  ];
+  multiPkgs = pkgs: with pkgs; [
+    zlib
+    xorg.libXxf86vm
+    curl
+    openal
+    openssl_1_0_2
+    xorg.libXext
+    xorg.libX11
+    xorg.libXrandr
+    mesa_glu
+  ];
+  runScript = "bash";
+}).env
+```
+
+the sandbox can be entered with
+
+```bash
+nix-shell fhsUser.nix
 ```
 
 ## What are channels and how they get updated?

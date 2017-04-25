@@ -8,5 +8,7 @@
 
 # Interactive Websites
 
-* [NixOS Option Search](https://nixos.org/nixos/manual/ ) - full-text search through all options of NixOS
+* [NixOS Packages Search](https://nixos.org/nixos/packages.html) - full-text search through all packages of NixOS
+* [NixOS Option Search](https://nixos.org/nixos/options.html) - full-text search through all options of NixOS
+* [NixOS Code Search](https://search.nix.gsc.io/) - full-text search through NixOS related packages
 * [A tour of nix](https://nixcloud.io/tour/?id=1) - interactive nix tutorial
