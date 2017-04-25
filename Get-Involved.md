@@ -37,9 +37,14 @@ They do not have special privileges as everybody can suggest updates and modific
 
 # Communicate with like-minded
 
-## Join the Mailinglist
+## Join the mailinglist
 There is currently only one official Mailinglist related to nixOS, [nix-dev](https://lists.science.uu.nl/mailman/listinfo/nix-dev). There is no nix-user list, everybody is a developer.
 
 ## Join the chat
-The official nixOS channel resides on [irc.freenode.org](https://webchat.freenode.net/) in `#nixos`.
+The official NixOS channel resides on [irc.freenode.org](https://webchat.freenode.net/) in `#nixos`.
 
+In addition to that there is also the inofficial [NixOS matrix channel](https://riot.im/app/#/room/#nix:matrix.org)
+
+## Join the forums
+Check out the [NixOS Reddit channel](https://www.reddit.com/r/NixOS/) and help
+answering questions on Stack Overflow for [NixOS](https://stackoverflow.com/questions/tagged/nixos) and [nix](https://stackoverflow.com/questions/tagged/nix).
