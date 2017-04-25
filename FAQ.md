@@ -212,7 +212,7 @@ nix-shell fhsUser.nix
 
 ## What are channels and how they get updated?
 
-[Nixpkgs](https://github.com/NixOS/nixpkgs) is the git repository containing all packages and nixos modules/expressions. Installing packages directly from Nixpkgs master branch is possible but a bit risky as git commits are merged into master before being heavily tested. That's where channels are useful.
+[Nixpkgs](https://github.com/NixOS/nixpkgs) is the git repository containing all packages and NixOS modules/expressions. Installing packages directly from Nixpkgs master branch is possible but a bit risky as git commits are merged into master before being heavily tested. That's where channels are useful.
 
 A "channel" is a name for the latest "verified" git commits in Nixpkgs. Each channel has a different definition of what "verified" means. Each time a new git commit is verified, the channel declaring this verification gets updated. Contrary to an user of the git master branch, a channel user will benefit both from verified commits and binary packages from the binary cache.
 
@@ -233,7 +233,7 @@ Channels are reified as git branches in the [nixpkgs-channels repository](https:
 Channel update works as follows:
 
 1. Each channel has a particular job at **hydra.nixos.org** which must succeed:
-  - For nixos: the trunk-combined [tested](http://hydra.nixos.org/job/nixos/trunk-combined/tested) job, which contains some automated nixos tests.
+  - For NixOS: the trunk-combined [tested](http://hydra.nixos.org/job/nixos/trunk-combined/tested) job, which contains some automated NixOS tests.
   - For nixos-small: the unstable-small [tested](http://hydra.nixos.org/job/nixos/unstable-small/tested) job.
   - For nixpkgs: the trunk [unstable](http://hydra.nixos.org/job/nixpkgs/trunk/unstable) job, which contains some critical release packages.
 2. Once the job succeeds at a particular nixpkgs commit, **cache.nixos.org** will download binaries from **hydra.nixos.org**.
