@@ -178,6 +178,38 @@ And run with:
 $ ./result/bin/mybinaryprogram
 ```
 
+Another possibility is using a FHS-compatible Sandbox with [buildFHSUserEnv](https://nixos.org/nixpkgs/manual/#sec-fhs-environments)
+
+```nix
+#fhsUser.nix
+{ pkgs ? import <nixpkgs> {} }:
+
+(pkgs.buildFHSUserEnv {
+  name = "example-env";
+  targetPkgs = pkgs: with pkgs; [
+    coreutils
+  ];
+  multiPkgs = pkgs: with pkgs; [
+    zlib
+    xorg.libXxf86vm
+    curl
+    openal
+    openssl_1_0_2
+    xorg.libXext
+    xorg.libX11
+    xorg.libXrandr
+    mesa_glu
+  ];
+  runScript = "bash";
+}).env
+```
+
+the sandbox can be entered with
+
+```bash
+nix-shell fhsUser.nix
+```
+
 ## What are channels and how they get updated?
 
 [Nixpkgs](https://github.com/NixOS/nixpkgs) is the git repository containing all packages and nixos modules/expressions. Installing packages directly from Nixpkgs master branch is possible but a bit risky as git commits are merged into master before being heavily tested. That's where channels are useful.
