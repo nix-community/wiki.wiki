@@ -41,7 +41,7 @@ The warning can be ignored for profiles that are listed/linked in /nix/var/nix/p
 
 Consult man pages of nix-store and nix-instantiate for further information.
 
-## Why <hash>-<name> instead of <name>-<hash>?
+## Why \<hash>-\<name> instead of \<name>-\<hash>?
 
 For the rare cases where we have to dig into the /nix/store it is more practical to keep in mind the first few letters at the beginning than finding a package by name.  In addition, the hash is printed by Nix commands. If you still wonder why, run `ls -1 /nix/store | sort -R -t - -k 2 | less</code>` in your shell.
 
