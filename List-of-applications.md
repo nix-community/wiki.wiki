@@ -13,6 +13,10 @@ People do cool stuff with nix, this is an non-exhaustive overview
 * Node.js
   - [node2nix](https://github.com/svanderburg/node2nix)
   - [npm2nix](https://github.com/NixOS/npm2nix)
+
+  - yarn-based (carry the same name but different implementations):
+    - [yarn2nix](https://github.com/moretea/yarn2nix) by moretea
+    - [yarn2nix](https://github.com/Profpatsch/yarn2nix) by Profpatsch
 * Python:
   - [pip2nix](https://github.com/johbo/pip2nix)
   - [pypi2nix](https://github.com/garbas/pypi2nix)
