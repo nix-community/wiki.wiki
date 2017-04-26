@@ -12,3 +12,4 @@
 * [NixOS Option Search](https://nixos.org/nixos/options.html) - full-text search through all options of NixOS
 * [NixOS Code Search](https://search.nix.gsc.io/) - full-text search through NixOS related packages
 * [A tour of nix](https://nixcloud.io/tour/?id=1) - interactive nix tutorial
+* [How old is ...](http://howoldis.herokuapp.com/) - when have the nixos-channels last updated
