@@ -1,6 +1,7 @@
 People do cool stuff with nix, this is an non-exhaustive overview
 
 * [nix-user-chroot]( https://github.com/lethalman/nix-user-chroot ) - install nix as an unpriviliged user on any system
+* [not-os](https://github.com/cleverca22/not-os) - build a system firmware for embedded devices
 
 # Language specific Package helper
 
