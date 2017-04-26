@@ -1,4 +1,4 @@
-People do cool stuff with nix, this is an non-exhaustive overview
+People do cool stuff with nix, this is an non-exhaustive overview sorted by name, not relevance.
 
 * [nix-bundle](https://github.com/matthewbauer/nix-bundle) - package Nix attributes into single-file executables.
 * [nix-user-chroot]( https://github.com/lethalman/nix-user-chroot ) - install nix as an unpriviliged user on any system
