@@ -309,3 +309,21 @@ echo "build-chroot-dirs = $(nix-store -qR $(nix-build '<nixpkgs>' -A bash)|xargs
 ```
 
 On NixOS this is done automatically.
+
+## I cannot find $package when running `nix-env -qaP` even with channels configured
+
+Not all packages are listed, some are marked as unfree, for example `unrar` and `teamspeak_client`.
+If you want to install these packages as a user you need to enable it in `~/.nixpkgs/config.nix`:
+```
+{
+  ...
+  allowUnfree = true;
+}
+```
+If you want to enable unfree packages in your `/etc/nixos/configuration.nix`:
+```
+{
+  ...
+  nixpkgs.config.allowUnfree = true;
+}
+```
