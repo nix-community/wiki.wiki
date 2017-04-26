@@ -33,7 +33,7 @@ stdenv.mkDerivation rec {
 ```
 
 There can be multiple maintainers per package. Maintainers will receive emails from [Hydra](Hydra) when package builds enters a failed state.
-They do not have special privileges as everybody can suggest updates and modifications to any package. However they might be consulted by Nixos members for testing and as a domain experts, when somebody else make a change to a package.
+They do not have special privileges as everybody can suggest updates and modifications to any package. However they might be consulted by NixOS members for testing and as a domain experts, when somebody else make a change to a package.
 
 # Communicate with like-minded
 

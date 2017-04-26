@@ -5,6 +5,7 @@ People do cool stuff with nix, this is an non-exhaustive overview sorted by name
 * [not-os](https://github.com/cleverca22/not-os) - build a system firmware for embedded devices
 
 # Language specific Package helper
+The official overview can be found in the [nixpkgs manual]( http://nixos.org/nixpkgs/manual/#chap-language-support )
 
 * Go:
   - [go2nix](https://github.com/kamilchm/go2nix)
