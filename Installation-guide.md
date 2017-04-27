@@ -1,0 +1,10 @@
+For commodity PC hardware the [official manual](https://nixos.org/nixos/manual/index.html#ch-installation) should covers the most use cases.
+
+## Install Nixos on VPS/Cloud-Provider
+
+Not all providers allow to upload own images or provide NixOS images for installation. However there are a few
+ways to install NixOS anyhow.
+
+On digitalocean the project [nixos-infect](https://github.com/elitak/nixos-infect) can be used to transform an existing installation into NixOS. This method will be also used in the next version of [NixOps](https://github.com/NixOS/nixops/pull/562).
+
+A similar project is [nixos-in-place](https://github.com/jeaye/nixos-in-place), which also targets other Provider.
