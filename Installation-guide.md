@@ -8,3 +8,5 @@ ways to install NixOS anyhow.
 On digitalocean the project [nixos-infect](https://github.com/elitak/nixos-infect) can be used to transform an existing installation into NixOS. This method will be also used in the next version of [NixOps](https://github.com/NixOS/nixops/pull/562).
 
 A similar project is [nixos-in-place](https://github.com/jeaye/nixos-in-place), which also targets other provider.
+
+A different approach is to build an kexec to start the installer from an booted linux as shown in this [repo](https://github.com/cleverca22/nix-tests/tree/master/kexec)
