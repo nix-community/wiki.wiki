@@ -14,6 +14,7 @@ A different approach is to build an kexec to start the installer from an booted 
 ## Install Stories
 Add the code you needed to run in order to deploy NixOS at $provider .
 ### Hetzner
+Hetzner provides an [interface](https://wiki.hetzner.de/index.php/LARA/en#Installing_an_OS) to upload your own ISO-images. However you may want to build your own iso-image, which has openssh with ssh keys due the lack of a remote console. An easier method to install NixOS on Hetzner, is to use the existing integration into [NixOps](https://nixos.org/nixops/manual/#idm140737318364240)
 ### CloudAtCost
 ### scaleways
 ### ...
