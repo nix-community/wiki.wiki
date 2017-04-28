@@ -10,3 +10,10 @@ On digitalocean the project [nixos-infect](https://github.com/elitak/nixos-infec
 A similar project is [nixos-in-place](https://github.com/jeaye/nixos-in-place), which also targets other provider.
 
 A different approach is to build an kexec to start the installer from an booted linux as shown in this [repo](https://github.com/cleverca22/nix-tests/tree/master/kexec)
+
+## Install Stories
+Add the code you needed to run in order to deploy NixOS at $provider .
+### Hetzner
+### CloudAtCost
+### scaleways
+### ...
