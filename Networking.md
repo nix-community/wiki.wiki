@@ -8,7 +8,7 @@ Sometimes the hosting provider manages ipv6 networks via a so-called *DUID* or
 *clientid*. This snippet is required to make the network routable:
 
 
-```
+```nix
 { config, pkgs, ... }:
 
 let
