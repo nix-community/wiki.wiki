@@ -3,7 +3,7 @@ use case you are looking for. All configuration is for `configuration.nix`
 
 # IPv6
 
-## DUID Configuration
+## Prefix delegation with fixed DUID
 Sometimes the hosting provider manages ipv6 networks via a so-called *DUID* or
 *clientid*. This snippet is required to make the network routable:
 
