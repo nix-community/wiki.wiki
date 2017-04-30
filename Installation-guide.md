@@ -1,5 +1,38 @@
 For commodity PC hardware the [official manual](https://nixos.org/nixos/manual/index.html#ch-installation) should covers the most use cases.
 
+## Build a custom installation image
+
+NixOS provides an easy way to build a custom variant of the installation image.
+It allows to specify a custom `configuration.nix` which is used to build the image
+
+```nix
+# myiso.nix
+{ config, lib, pkgs, modulesPath, ... }:
+{
+   imports = [
+     <nixpkgs/nixos/modules/installer/cd-dvd/installation-cd-minimal.nix>
+   ];
+
+   # the following allows to embed your own ssh key into the image
+   users.extraUsers.root.openssh.authorizedKeys.keys = [
+     "ssh-ed25519 AaAeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee username@host"
+   ];
+}
+```
+
+The **full path** of the file needs to be passed to `nix-build`.
+
+```
+$ nix-build '<nixpkgs/nixos>' -A config.system.build.isoImage -I nixos-config=/etc/nixos/myiso.nix
+```
+
+The resulting image can be found in `result`:
+
+```
+$ ls result/iso/                                                                                                                                                      
+nixos-17.09.git.158ec57-x86_64-linux.iso
+```
+
 ## Install Nixos on VPS/Cloud-Provider
 
 Not all providers allow to upload own images or provide NixOS images for installation. However there are a few
