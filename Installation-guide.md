@@ -48,7 +48,7 @@ ways to install NixOS anyhow.
 
 [nixos-in-place](https://github.com/jeaye/nixos-in-place) is a generic approach, to install NixOS from an existing Linux.
 
-A different approach is to build an kexec to start the installer from an booted linux as shown in this [repo](https://github.com/cleverca22/nix-tests/tree/master/kexec)
+A different approach is to build an kexec-based image to start the installer from an booted linux as shown in this [repo](https://github.com/cleverca22/nix-tests/tree/master/kexec)
 
 ## Install Stories
 Add the code you needed to run in order to deploy NixOS at $provider .
