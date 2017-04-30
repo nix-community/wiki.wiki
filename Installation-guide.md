@@ -3,6 +3,7 @@ For commodity PC hardware the [official manual](https://nixos.org/nixos/manual/i
 ## Build a custom installation image
 
 NixOS provides an easy way to build a custom variant of the installation image.
+This might be useful to embed your own ssh key or enable additional features like zfs support.
 It allows to specify a custom `configuration.nix` which is used to build the image
 
 ```nix
@@ -12,7 +13,9 @@ It allows to specify a custom `configuration.nix` which is used to build the ima
    imports = [
      <nixpkgs/nixos/modules/installer/cd-dvd/installation-cd-minimal.nix>
    ];
-  
+   # enable zfs support
+   #boot.supportedFilesystems = [ "zfs" ];
+
    # enable sshd on boot
    services.openssh = {
      enable = true;
