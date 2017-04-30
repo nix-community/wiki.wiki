@@ -12,7 +12,12 @@ It allows to specify a custom `configuration.nix` which is used to build the ima
    imports = [
      <nixpkgs/nixos/modules/installer/cd-dvd/installation-cd-minimal.nix>
    ];
-
+  
+   # enable sshd on boot
+   services.openssh = {
+     enable = true;
+     startWhenNeeded = true;
+   };
    # the following allows to embed your own ssh key into the image
    users.extraUsers.root.openssh.authorizedKeys.keys = [
      "ssh-ed25519 AaAeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee username@host"
