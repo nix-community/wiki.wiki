@@ -1,5 +1,7 @@
 ## Security
 
+### Dnscrypt
+
 Usually dns is not encrypted and unauthenticated by default. 
 Some countries or provider may change the result of domain resolution.
 The following snippet will enable dnscrypt and set it as the default
