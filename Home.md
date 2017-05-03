@@ -1,4 +1,4 @@
-# Welcome to the in unofficial NixOS Wiki!
+# Welcome to the unofficial NixOS Wiki!
 
 ## The distribution
 * [NixOS](NixOS)
