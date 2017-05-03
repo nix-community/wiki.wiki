@@ -1,0 +1,2 @@
+[NixOS](https://nixos.org/) is a Linux distribution based on the [nix](https://nixos.org/nix/) package manager.
+Using the facilities of its package manager it allows reproducible and declarative system configuration management.
