@@ -293,11 +293,19 @@ you can add the Hydra cache to the trusted binary caches in nix.conf or configur
 
 ## I'm trying to install NixOS but my Wifi isn't working and I don't have an ethernet port
 
-Most phones will allow you to share your Wifi connection over USB. On Android you can enable this setting via Settings > Wireless & Networks / More ... > Tethering & portable hotspot > USB tethering. This should be enough to allow you to install NixOS, and then fix your Wifi.iPhones only let you tether using your data connection rather than WiFi.
+Most phones will allow you to share your Wifi connection over USB. On Android you can enable this setting via Settings > Wireless & Networks / More ... > Tethering & portable hotspot > USB tethering. This should be enough to allow you to install NixOS, and then fix your Wifi. iPhones only let you tether using your data connection rather than WiFi.
 
-## I'm coming from Gentoo, how can I disable the binary cache and build everything locally?
+## How can I disable the binary cache and build everything locally?
 
-Set the binary caches to an empty list: `nix.binaryCaches = [];`
+Set the binary caches to an empty list: `nix.binaryCaches = [];` in
+`configuration.nix` or pass ad-hoc `--option binary-caches ""` as parameter to nix-build or
+its wrappers.
+This is also useful to make simple configuration changes in NixOS (ex.: network related), when no network
+connectivity is available:
+
+```console
+$ nixos-rebuild switch --option binary-caches ""
+```
 
 ## How do I enable chrooted builds on non-NixOS?
 
