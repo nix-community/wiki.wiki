@@ -8,7 +8,7 @@
 * [List of applications](List-of-applications)
 
 ## Our community
-* Mailingliste: [nix-dev](https://lists.science.uu.nl/mailman/listinfo/nix-dev)
+* Mailing list: [nix-dev](https://lists.science.uu.nl/mailman/listinfo/nix-dev)
 * IRC: [#nixos](irc://irc.freenode.net/nixos) on freenode
 * Bugtracker: [Nixpkgs](https://github.com/NixOS/nixpkgs/issues)
 * See also [Get involved](Get-Involved)
