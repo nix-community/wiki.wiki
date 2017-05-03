@@ -312,11 +312,19 @@ $ nixos-rebuild switch --option binary-caches ""
 Two options are needed to make chrooted builds work on Nix, <code>build-use-chroot</code> and <code>build-chroot-dirs</code>:
 
 ```
-echo "build-use-chroot = true" >> /etc/nix/nix.conf
-echo "build-chroot-dirs = $(nix-store -qR $(nix-build '<nixpkgs>' -A bash)|xargs echo /bin/sh=$(nix-build '<nixpkgs>' -A bash)/bin/bash)" >> /etc/nix/nix.conf
+cat >> /etc/nix/nix.conf <<EOF
+build-use-chroot = true
+build-chroot-dirs = $(nix-store -qR $(nix-build '<nixpkgs>' -A bash)|xargs echo /bin/sh=$(nix-build '<nixpkgs>' -A bash)/bin/bash)
+EOF
 ```
 
-On NixOS this is done automatically.
+On NixOS set the following in `configuration.nix`:
+
+```
+nix.extraOptions = ''
+  build-use-sandbox = true
+'';
+```
 
 ## I cannot find $package when running `nix-env -qaP` even with channels configured
 
