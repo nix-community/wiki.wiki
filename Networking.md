@@ -25,7 +25,7 @@ in {
   networking.useDHCP = true;
   networking.dhcpcd.persistent = true;
   networking.dhcpcd.extraConfig = ''
-    clientid "${client-id}"
+    clientid "${clientid}"
     noipv6rs
     interface ${interface}
     ia_pd 1/${network} ${interface}
