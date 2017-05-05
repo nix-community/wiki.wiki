@@ -1,7 +1,7 @@
 ## Contribution guidelines
 
 According to the [official guidelines](https://nixos.org/nixpkgs/manual/#contributing-guidelines) for python
-new package expressions for Python libraries should be placed in `pkgs/development/python-modules/<name>/default.nix`. Those expressions are then referenced from `pkgs/top-level/python-packages.nix` like in this example:
+new package expressions should be placed in `pkgs/development/python-modules/<name>/default.nix`. Those expressions are then referenced from `pkgs/top-level/python-packages.nix` like in this example:
 
 ```nix
 {
