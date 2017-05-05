@@ -270,7 +270,7 @@ $ exit
 
 Be sure to [report the incorrect url](https://github.com/NixOS/nixpkgs/issues) or [fix it yourself](https://github.com/NixOS/nixpkgs/pulls).
 
-# How do I know the sha256 to use with fetchgit/fetchsvn/fetchbzr/fetchcvs?
+## How do I know the sha256 to use with fetchgit/fetchsvn/fetchbzr/fetchcvs?
 
 Install `nix-prefetch-scripts` and use the corresponding nix prefetch helper.
 For instance to get the checksum of a git repository use:
