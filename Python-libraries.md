@@ -1,11 +1,12 @@
-## Organization 
+## Contribution guidelines
 
-Expressions for Python libraries should be placed in `pkgs/development/python-modules/<name>/default.nix`.
+According to the [official guidelines](https://nixos.org/nixpkgs/manual/#contributing-guidelines) for python
+new package expressions for Python libraries should be placed in `pkgs/development/python-modules/<name>/default.nix`. Those expressions are then referenced from `pkgs/top-level/python-packages.nix` like in this example:
 
-Then they should be referenced from `pkgs/top-level/python-packages.nix` like in this example:
+```nix
+aenum = callPackage ../development/python-modules/aenum { };
+```
 
-    aenum = callPackage ../development/python-modules/aenum { };
-
-### TODO
-
-Most libraries are defined directly in `pkgs/top-level/python-packages.nix`. This should change! If you have time, take an existing library and move it to its own `python-module`.
+The reasoning behind this, is the large size of `pkgs/top-level/python-packages.nix`.
+Unfortunately most libraries are still defined in-place in `pkgs/top-level/python-packages.nix`. If 
+a change to library is necessary or an update is made, it is recommend to move the modified package out of `pkgs/top-level/python-packages.nix`.
