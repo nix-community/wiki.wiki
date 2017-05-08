@@ -15,7 +15,7 @@ myscript-package = pkgs.stdenv.mkDerivation {
       requests2
     ]))
   ];
-  unpackPhase = "true";
+  unpackPhase = ":";
   installPhase = "install -m755 -D ${./myscript.py} $out/bin/myscript";
 };
 ```
