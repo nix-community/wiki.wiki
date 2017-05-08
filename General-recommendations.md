@@ -20,7 +20,7 @@ myscript-package = pkgs.stdenv.mkDerivation {
 };
 ```
 `nix` will automatically replace shebangs, for ex. `#!/usr/bin/env python3` with dependencies given in `buildInputs`.
-As the derivation got `pkgs.python36.withPackages (...)` as an buildInput, it will create a [virtualenv](https://virtualenv.pypa.io/en/stable/)-like python wrapper.
+As the derivation got `pkgs.python36.withPackages (...)` in `buildInputs`, it will create a [virtualenv](https://virtualenv.pypa.io/en/stable/)-like python wrapper.
 The python wrapper will have all specified dependencies and will be used to call the script.
 
 In NixOS, the package can be put into `environment.systemPackages`, and `myscript` will be available as a global command.
