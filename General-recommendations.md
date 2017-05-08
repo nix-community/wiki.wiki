@@ -27,6 +27,8 @@ In NixOS, the package can be put into `environment.systemPackages`, and `myscrip
 
 Source: [nh2 @ StackOverflow]( http://stackoverflow.com/questions/43837691/how-to-package-a-single-python-script-with-nix/43837692#43837692 )
 
+A more lightweight alternative is to use `nix-shell` in the shebang line as described in this [gist](https://gist.github.com/travisbhartwell/f972aab227306edfcfea)
+
 ## Security
 
 ### Dnscrypt
