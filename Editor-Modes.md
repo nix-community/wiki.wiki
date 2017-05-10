@@ -15,3 +15,5 @@ This is a list of editor modes for Nix syntax.
   - [atom-nix](https://github.com/wmertens/atom-nix)
 - Visual Studio Code
   - [vscode-nix](https://github.com/bbenoist/vscode-nix)
+- Howl
+  - [howl-nix](https://github.com/rokf/howl-nix)
