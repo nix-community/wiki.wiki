@@ -18,3 +18,4 @@
 # Tutorials
 
 * [Nix cookbook](http://funops.co/nix-cookbook/)
+* [Nix shell workshop](https://github.com/nixcloud/nix-shell-workshop)
