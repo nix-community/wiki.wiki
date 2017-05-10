@@ -1,9 +1,10 @@
 People do cool stuff with nix, this is an non-exhaustive overview sorted by name, not relevance.
 
 * [nix-bundle](https://github.com/matthewbauer/nix-bundle) - package Nix attributes into single-file executables.
+* [nix-darwin](https://github.com/LnL7/nix-darwin) - NixOS modules for Darwin
 * [nix-user-chroot]( https://github.com/lethalman/nix-user-chroot ) - install nix as an unpriviliged user on any system
 * [not-os](https://github.com/cleverca22/not-os) - build a system firmware for embedded devices
-* [nix-darwin](https://github.com/LnL7/nix-darwin) - NixOS modules for Darwin
+* [styx](https://github.com/styx-static/styx) - Static site generator in Nix expression language
 
 # Language specific Package helper
 The official overview can be found in the [nixpkgs manual]( http://nixos.org/nixpkgs/manual/#chap-language-support )
@@ -24,6 +25,8 @@ The official overview can be found in the [nixpkgs manual]( http://nixos.org/nix
   - [bundix](https://github.com/manveru/bundix)
 * Haskell
   - [cabal2nix](https://github.com/NixOS/cabal2nix)
+* Scala
+  - [sbtix](https://github.com/teozkr/Sbtix)
 
 # Extensions/Overlays/Sample Configuration for nixpkgs
 
