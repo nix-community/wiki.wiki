@@ -28,5 +28,6 @@ The official overview can be found in the [nixpkgs manual]( http://nixos.org/nix
   - [cratesio2nix](https://github.com/williamyaoh/cratesio2nix)
   - [nixcrates](https://github.com/fractalide/nixcrates)
   - [nix-crates-index](https://github.com/fractalide/nix-crates-index)
+  - [manilla](https://github.com/williamyaoh/manilla)
 * Erlang
   - [hex2nix](https://github.com/erlang-nix/hex2nix)
