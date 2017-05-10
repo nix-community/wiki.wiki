@@ -1,21 +1,20 @@
-- https://github.com/areina/nixos-config
-- https://github.com/akavel/nix-config
-- https://github.com/nickjanus/nixos-config
-- https://github.com/mogria/nixos-config
-- https://github.com/mxjessie/nixos-configs
-- https://github.com/netcave/nix-files
-- https://github.com/barrucadu/nixfiles
-- https://github.com/taktoa/server-config
-- https://github.com/trishume/nixfiles
-- https://github.com/prikhi/nixos-config
-- https://github.com/snabblab/snabblab-nixos
-- https://github.com/sheenobu/nixos
-- https://github.com/openlab-aux/vuizvui
-- https://github.com/NixOS/nixos-hardware
-- https://github.com/mozilla/nixpkgs-mozilla
-- https://github.com/mozilla-releng/services
-- https://github.com/peel/dotfiles
-- https://github.com/headcounter/deployment
-- https://github.com/LnL7/nix-docker
-- https://github.com/bennofs/etc-nixos
-- https://github.com/pSub/configs
+- [@areina's NixOS config](https://github.com/areina/nixos-config)
+- [@akavel's Nixpkgs config](https://github.com/akavel/nix-config)
+- [@nickjanus's NixOS config](https://github.com/nickjanus/nixos-config)
+- [@mogria's NixOS config](https://github.com/mogria/nixos-config)
+- [@mxjessie's NixOS config](https://github.com/mxjessie/nixos-configs)
+- [@netcave's NixOS config](https://github.com/netcave/nix-files)
+- [@barrucadu's NixOS config](https://github.com/barrucadu/nixfiles)
+- [@taktoa's NixOS config](https://github.com/taktoa/server-config)
+- [@trishume's NixOS config](https://github.com/trishume/nixfiles)
+- [@prikhi's NixOS config](https://github.com/prikhi/nixos-config)
+- [Snabb Lab's NixOS config](https://github.com/snabblab/snabblab-nixos)
+- [@sheenobu's NixOS config](https://github.com/sheenobu/nixos)
+- [OpenLab's NixOS config](https://github.com/openlab-aux/vuizvui)
+- [@peel's NixOS config](https://github.com/peel/dotfiles)
+- [headcounter's NixOps config](https://github.com/headcounter/deployment)
+- [@LnL7's NixOS docker config](https://github.com/LnL7/nix-docker)
+- [@bennofs's NixOS config](https://github.com/bennofs/etc-nixos)
+- [@pSub's NixOS/Nixpkgs/NixOps config](https://github.com/pSub/configs)
+- [nixos-hardware](https://github.com/NixOS/nixos-hardware) - NixOS code snippets for dedicated hardware
+- [nixpkgs-mozilla](https://github.com/mozilla/nixpkgs-mozilla) - Overlay for firefox-dev and gecko packages
