@@ -13,3 +13,8 @@
 * [NixOS Code Search](https://search.nix.gsc.io/) - full-text search through NixOS related packages
 * [A tour of nix](https://nixcloud.io/tour/?id=1) - interactive Nix tutorial
 * [How old is ...](http://howoldis.herokuapp.com/) - when have the nixos-channels last updated
+* [Hydra](https://hydra.nixos.org/)
+
+# Tutorials
+
+* [Nix cookbook](http://funops.co/nix-cookbook/)
