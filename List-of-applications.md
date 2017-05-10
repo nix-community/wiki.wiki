@@ -16,6 +16,10 @@ People do cool stuff with nix, this is an non-exhaustive overview sorted by name
 * [narfuse](https://github.com/taktoa/narfuse)
 * [nix-home](https://github.com/sheenobu/nix-home)
 
+# Continuous Integrations
+* [Hydra](https://github.com/nixos/hydra)
+* [hercules](https://github.com/hercules-ci/hercules)
+
 # See also
 
 * [Language-specific package helpers](https://github.com/nixos-users/wiki/wiki/Language-specific-Package-Helpers)
