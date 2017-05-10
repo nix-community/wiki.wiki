@@ -2,6 +2,7 @@ This is a list of editor modes for Nix syntax.
 
 - Emacs
   - [nix-mode](https://github.com/matthewbauer/nix-mode)
+  - [nix-buffer](https://github.com/shlevy/nix-buffer)
 - Vim
   - [vim-nix](https://github.com/LnL7/vim-nix)
 - IntelliJ IDEA
