@@ -34,7 +34,7 @@ stdenv.mkDerivation {
 }
 ```
 
-## Why does it work like that?
+### Why does it work like that?
 
 This helps ensure purity of builds: on other distributions, the result of
 building a piece of software may depend on which other software you have
