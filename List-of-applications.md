@@ -2,9 +2,7 @@ People do cool stuff with nix, this is an non-exhaustive overview sorted by name
 
 * [nix-bundle](https://github.com/matthewbauer/nix-bundle) - package Nix attributes into single-file executables.
 * [nix-darwin](https://github.com/LnL7/nix-darwin) - NixOS modules for Darwin
-* [nix-index](https://github.com/bennofs/nix-index) - Quickly locate nix packages with specific files
 * [nix-user-chroot]( https://github.com/lethalman/nix-user-chroot ) - install nix as an unpriviliged user on any system
-* [nox](https://github.com/madjar/nox)
 * [not-os](https://github.com/cleverca22/not-os) - build a system firmware for embedded devices
 * [styx](https://github.com/styx-static/styx) - Static site generator in Nix expression language
 
@@ -36,6 +34,17 @@ The official overview can be found in the [nixpkgs manual]( http://nixos.org/nix
 * Rust
   - [cratesio2nix](https://github.com/williamyaoh/cratesio2nix)
   - [nixcrates](https://github.com/fractalide/nixcrates)
+  - [nix-crates-index](https://github.com/fractalide/nix-crates-index)
+
+# Nix helpers
+
+* [nox](https://github.com/madjar/nox)
+* [nix-index](https://github.com/bennofs/nix-index) - Quickly locate nix packages with specific files
+* [nix-info](https://github.com/nix-hackers/nix-info)
+* [nix-upgrade-scripts](https://github.com/peterhoeg/nix-upgrade-scripts)
+* [nixops-manager](https://github.com/grafted-in/nixops-manager)
+* [narfuse](https://github.com/taktoa/narfuse)
+* [nix-home](https://github.com/sheenobu/nix-home)
 
 # See also
 
