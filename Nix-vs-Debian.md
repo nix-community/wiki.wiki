@@ -1,6 +1,6 @@
 | Task               | Ubuntu                     | NixOS (system-wide and root) | NixOS (user) and Nix in general |
 |--------------------|----------------------------|------------------------------|--------------------------------|
-| Install a package  | ```sudo apt-get install emacs``` | In /etc/nixos/configuration.nix: ```systemPackages = with pkgs; [ <other packages...> emacs ];``` |
+| Install a package  | ```sudo apt-get install emacs``` | In /etc/nixos/configuration.nix: ```systemPackages = with pkgs; [ <other packages...> emacs ];``` | ```nix-env -iA nixpkgs.emacs``` |
 | Uninstall a package | ```sudo apt-get remove emacs``` | remove from /etc/nixos/configuration.nix: ```sudo nixos-rebuild switch``` | ```nix-env -e emacs``` |
 | Uninstall a package removing its configuration | ```apt-get purge emacs``` | All configuration is in configuration.nix | |
 | Update the list of packages | ```sudo apt-get update```  | ```sudo nix-channel --update``` | ```nix-channel --update``` |
