@@ -5,8 +5,8 @@ The official overview can be found in the [nixpkgs manual]( http://nixos.org/nix
 * Go:
   - [go2nix](https://github.com/kamilchm/go2nix)
 * Python:
+  - [pypi2nix](https://github.com/garbas/pypi2nix) - Recommended by Community
   - [pip2nix](https://github.com/johbo/pip2nix)
-  - [pypi2nix](https://github.com/garbas/pypi2nix)
   - [python2nix](https://github.com/proger/python2nix)
   - [nix-pip](https://github.com/badi/nix-pip)
 * Node.js
