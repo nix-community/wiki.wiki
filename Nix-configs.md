@@ -1,7 +1,21 @@
-https://github.com/areina/nixos-config
-https://github.com/akavel/nix-config
-https://github.com/nickjanus/nixos-config
-https://github.com/mogria/nixos-config
-https://github.com/mxjessie/nixos-configs
-https://github.com/netcave/nix-files
-https://github.com/barrucadu/nixfiles
+- https://github.com/areina/nixos-config
+- https://github.com/akavel/nix-config
+- https://github.com/nickjanus/nixos-config
+- https://github.com/mogria/nixos-config
+- https://github.com/mxjessie/nixos-configs
+- https://github.com/netcave/nix-files
+- https://github.com/barrucadu/nixfiles
+- https://github.com/taktoa/server-config
+- https://github.com/trishume/nixfiles
+- https://github.com/prikhi/nixos-config
+- https://github.com/snabblab/snabblab-nixos
+- https://github.com/sheenobu/nixos
+- https://github.com/openlab-aux/vuizvui
+- https://github.com/NixOS/nixos-hardware
+- https://github.com/mozilla/nixpkgs-mozilla
+- https://github.com/mozilla-releng/services
+- https://github.com/peel/dotfiles
+- https://github.com/headcounter/deployment
+- https://github.com/LnL7/nix-docker
+- https://github.com/bennofs/etc-nixos
+- https://github.com/pSub/configs
