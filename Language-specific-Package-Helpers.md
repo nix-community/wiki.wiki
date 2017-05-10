@@ -12,10 +12,10 @@ The official overview can be found in the [nixpkgs manual]( http://nixos.org/nix
 * Node.js
   - [node2nix](https://github.com/svanderburg/node2nix)
   - [npm2nix](https://github.com/NixOS/npm2nix)
-
   - yarn-based (carry the same name but different implementations):
     - [yarn2nix](https://github.com/moretea/yarn2nix) by moretea
     - [yarn2nix](https://github.com/Profpatsch/yarn2nix) by Profpatsch
+  - [bower2nix](https://bitbucket.org/shlevy/bower2nix)
 * Ruby:
   - [bundix](https://github.com/manveru/bundix)
 * Haskell
