@@ -23,4 +23,4 @@ People do cool stuff with nix, this is an non-exhaustive overview sorted by name
 # See also
 
 * [Language-specific package helpers](https://github.com/nixos-users/wiki/wiki/Language-specific-Package-Helpers)
-* [Nix configs](https://github.com/nixos-users/wiki/wiki/Nix-configs)
+* [Configs](hhttps://github.com/nixos-users/wiki/wiki/Configs)
