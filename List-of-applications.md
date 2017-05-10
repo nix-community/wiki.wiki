@@ -17,6 +17,7 @@ The official overview can be found in the [nixpkgs manual]( http://nixos.org/nix
   - [pip2nix](https://github.com/johbo/pip2nix)
   - [pypi2nix](https://github.com/garbas/pypi2nix)
   - [python2nix)(https://github.com/proger/python2nix)
+  - [nix-pip](https://github.com/badi/nix-pip)
 * Node.js
   - [node2nix](https://github.com/svanderburg/node2nix)
   - [npm2nix](https://github.com/NixOS/npm2nix)
@@ -32,6 +33,9 @@ The official overview can be found in the [nixpkgs manual]( http://nixos.org/nix
   - [sbtix](https://github.com/teozkr/Sbtix)
 * Elisp
   - [emacs2nix](https://github.com/ttuegel/emacs2nix)
+* Rust
+  - [cratesio2nix](https://github.com/williamyaoh/cratesio2nix)
+  - [nixcrates](https://github.com/fractalide/nixcrates)
 
 # Extensions/Overlays/Sample Configuration for nixpkgs
 
