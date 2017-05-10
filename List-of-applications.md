@@ -37,7 +37,6 @@ The official overview can be found in the [nixpkgs manual]( http://nixos.org/nix
   - [cratesio2nix](https://github.com/williamyaoh/cratesio2nix)
   - [nixcrates](https://github.com/fractalide/nixcrates)
 
-# Extensions/Overlays/Sample Configuration for nixpkgs
+# See also
 
-* [nixos-hardware]( https://github.com/NixOS/nixos-hardware/ ) - NixOS code snippets for dedicated hardware
-* [nixpkgs-mozilla](https://github.com/mozilla/nixpkgs-mozilla) - Overlay for firefox-dev and gecko packages
+* [Nix configs](https://github.com/nixos-users/wiki/wiki/Nix-configs)
