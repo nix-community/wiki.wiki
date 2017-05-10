@@ -365,15 +365,20 @@ nix.extraOptions = ''
 
 ## I cannot find $package when running `nix-env -qaP` even with channels configured
 
-Not all packages are listed, some are marked as unfree, for example `unrar` and `teamspeak_client`.
-If you want to install these packages as a user you need to enable it in `~/.nixpkgs/config.nix`:
+Not all packages are listed. Packages may not be listed because:
+- the package is unfree, like e.g. `unrar` and `teamspeak_client`;
+- the package is part of an attribute set and `nix-env` doesn't recurse into this set (see `pkgs.recurseIntoAttrs`)
+ 
+## How can I install a proprietary or unfree package?
+
+If you want to install an unfree package as a user, then you need to enable it in `~/.nixpkgs/config.nix`:
 ```
 {
   ...
   allowUnfree = true;
 }
 ```
-If you want to enable unfree packages in your `/etc/nixos/configuration.nix`:
+If you want to enable unfree packages system-wide, then set in your `/etc/nixos/configuration.nix`:
 ```
 {
   ...
