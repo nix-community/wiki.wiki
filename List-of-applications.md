@@ -6,7 +6,7 @@ People do cool stuff with nix, this is an non-exhaustive overview sorted by name
 * [not-os](https://github.com/cleverca22/not-os) - build a system firmware for embedded devices
 * [styx](https://github.com/styx-static/styx) - Static site generator in Nix expression language
 
-# Language specific Package helper
+# Language-specific Package Helpers
 The official overview can be found in the [nixpkgs manual]( http://nixos.org/nixpkgs/manual/#chap-language-support )
 
 * Go:
