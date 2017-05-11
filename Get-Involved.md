@@ -2,7 +2,7 @@ This article describes how you can get involved in the NixOS ecosystem. Besides
 this wiki entry there is also the [official Community Information Website of NixOS](https://nixos.org/nixos/community.html).
 
 # Working on the nixpkgs repository
-Development in NixOS primarily driven by the work in [nixpkgs on github](https://github.com/nixos/nixpkgs). This repository contains both all packages available in your NixOS channel and all the options you can use for configuring your system with your `configuration.nix`.
+Development in NixOS primarily driven by the work in [nixpkgs on github](https://github.com/nixos/nixpkgs). This repository contains both all packages available in your NixOS channel and all the options you can use for configuring your system with your `configuration.nix`. To get your text editor to recognize Nix expressions, consider installing a Nix [editor mode](https://github.com/nixos-users/wiki/wiki/Editor-Modes)
 
 ## Report Issues
 Any issue can be reported in the nixpkgs issue-tracker [on github](https://github.com/nixos/nixpkgs/issues). Keep in mind that all work on nixpkgs is being done by volunteers and you cannot expect a quick response and solution for all problems you may face. In general Pull-Requests have a much shorter round-trip-time.
