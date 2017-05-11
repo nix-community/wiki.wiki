@@ -1,10 +1,14 @@
 # Documentation
 
 * [Nix Pills](http://nix-cookbook.readthedocs.io/en/latest/nix-pills.html) - series of blog post about Nix/Nixpkgs internals
-* [planet.nixos.org](http://planet.nixos.org/) - Aggregator for blogs related to nix/nixOS
 * [Official nix Manual](https://nixos.org/nix/manual/)
 * [Official NixOS Manual](https://nixos.org/nixos/manual/)
 * [Official Nixpkgs Manual](https://nixos.org/nixpkgs/manual/)
+
+# News
+* [planet.nixos.org](http://planet.nixos.org/) - Aggregator for blogs related to nix/nixOS
+* [NixOS Weekly](http://weekly.nixos.org/)
+* [nix-dev mailing list](https://mailman.science.uu.nl/pipermail/nix-dev/)
 
 # Interactive Websites
 
