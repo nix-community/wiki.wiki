@@ -26,3 +26,4 @@ People do cool stuff with nix, this is an non-exhaustive overview sorted by name
 
 * [Language-specific package helpers](https://github.com/nixos-users/wiki/wiki/Language-specific-Package-Helpers)
 * [Configs](https://github.com/nixos-users/wiki/wiki/Configs)
+* [NixOS Packages Search](https://nixos.org/nixos/packages.html) for searching through NixOS packages
