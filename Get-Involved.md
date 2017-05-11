@@ -17,7 +17,7 @@ There are two types of maintainer: Members of the NixOS organization and package
 Members of the NixOS organization have direct access to the [nixpkgs](https://github.com/Nixos/nixpkgs) 
 and can therefor can merge [pull requests](Create-pull-requests).
 
-Everybody can become a package maintainer by adding itself to `maintainers` attribute in the meta section of a package. Therefor first add your nick handle (preferable your GitHub username) to [lib/maintainer.nix](https://github.com/NixOS/nixpkgs/blob/master/lib/maintainers.nix#L3) and reference the said handle within the package:
+Everybody can become a package maintainer by adding to `maintainers` attribute in the meta section of a package. First add your nick handle (preferable your GitHub username) to [lib/maintainer.nix](https://github.com/NixOS/nixpkgs/blob/master/lib/maintainers.nix#L3) and reference the said handle within the package:
 
 ```nix
 { stdenv, fetchurl }:
@@ -35,7 +35,7 @@ stdenv.mkDerivation rec {
 There can be multiple maintainers per package. Maintainers will receive emails from [Hydra](Hydra) when package builds enters a failed state.
 They do not have special privileges as everybody can suggest updates and modifications to any package. However they might be consulted by NixOS members for testing and as a domain experts, when somebody else make a change to a package.
 
-# Communicate with like-minded
+# Communication
 
 ## Join the mailinglist
 There is currently only one official Mailinglist related to nixOS, [nix-dev](https://lists.science.uu.nl/mailman/listinfo/nix-dev). There is no nix-user list, everybody is a developer.
@@ -43,7 +43,7 @@ There is currently only one official Mailinglist related to nixOS, [nix-dev](htt
 ## Join the chat
 The official NixOS channel resides on [irc.freenode.org](https://webchat.freenode.net/) in `#nixos`.
 
-In addition to that there is also the inofficial [NixOS matrix channel](https://riot.im/app/#/room/#nix:matrix.org)
+In addition to that there is also the unofficial [NixOS matrix channel](https://riot.im/app/#/room/#nix:matrix.org)
 
 ## Join the forums
 Check out the [NixOS Reddit channel](https://www.reddit.com/r/NixOS/) and help
