@@ -10,10 +10,14 @@ Many scanners require firmware blobs which can be downloaded from the website of
     sha256 = "00cv25v4xlrgp3di9bdfd07pffh9jq2j0hncmjv3c65m8bqhjglq";
   };
   nixpkgs.config.packageOverrides = pkgs: {
-    xsaneGimp = pkgs.xsane.override { gimpSupport = true; };
+    xsaneGimp = pkgs.xsane.override { gimpSupport = true; }; # to build the gimp plugin
   };
 }
 ```
+
+To enable the gimp plugin you also need to manually create a symlink:
+`ln -s /run/current-system/sw/bin/xsane ~/.gimp-2.8/plug-ins/xsane`
+
 ## Support for HP scanners
 
 `hardware.sane.extraBackends = [ pkgs.hplipWithPlugin ];`
