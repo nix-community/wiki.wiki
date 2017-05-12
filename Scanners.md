@@ -9,8 +9,9 @@ Many scanners require firmware blobs which can be downloaded from the website of
     url = "https://media-cdn.ubuntu-de.org/wiki/attachments/52/46/Esfw41.bin"; #Epson Perfection 2480
     sha256 = "00cv25v4xlrgp3di9bdfd07pffh9jq2j0hncmjv3c65m8bqhjglq";
   };
+  # to build the gimp plugin
   nixpkgs.config.packageOverrides = pkgs: {
-    xsaneGimp = pkgs.xsane.override { gimpSupport = true; }; # to build the gimp plugin
+    xsaneGimp = pkgs.xsane.override { gimpSupport = true; }; 
   };
 }
 ```
