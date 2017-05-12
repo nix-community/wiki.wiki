@@ -16,7 +16,8 @@ Many scanners require firmware blobs which can be downloaded from the website of
 ```
 
 To enable the gimp plugin you also need to manually create a symlink:
-`ln -s /run/current-system/sw/bin/xsane ~/.gimp-2.8/plug-ins/xsane`
+
+    ln -s /run/current-system/sw/bin/xsane ~/.gimp-2.8/plug-ins/xsane
 
 ## Support for HP scanners
 
