@@ -6,7 +6,7 @@ People do cool stuff with nix, this is an non-exhaustive overview sorted by name
 * [not-os](https://github.com/cleverca22/not-os) - build a system firmware for embedded devices
 * [styx](https://github.com/styx-static/styx) - Static site generator in Nix expression language
 * [musnix](https://github.com/musnix/musnix) - real-time audio modules for nixOS
-* [fractalide](https://github.com/fractalide/fractalide) - Reusable Reproducible Rust Microservices
+* [fractalide](https://github.com/fractalide/fractalide) - Reusable Reproducible Polyglot Microservices
 
 # Nix helpers
 
