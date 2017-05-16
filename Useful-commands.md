@@ -1,0 +1,7 @@
+Get the store path for a package:
+
+    $ nix-repl
+    nix-repl> :l <nixpkgs>
+    Added 7486 variables.
+    nix-repl> "${xorg.libXtst}"                                                                                                 
+    "/nix/store/nlpnx21yjdjx2ii7ln4kcmbm0x1vy7w9-libXtst-1.2.3"
