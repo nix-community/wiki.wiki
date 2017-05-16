@@ -10,3 +10,7 @@ Since nixos-17.03 nixpkgs provides the `overlay` feature which can be used to ex
 This is an non-exhaustive list of overlays:
 
 - [Rust-nightly overlay]( https://github.com/mozilla/nixpkgs-mozilla ) - [details in nixpkgs manual]( http://nixos.org/nixpkgs/manual/#using-the-rust-nightlies-overlay )
+
+## NixOS enhancements
+- [nixsap](https://github.com/zalora/nixsap) - allows to run multiple instances of a service without containers
+- [musnix](https://github.com/musnix/musnix) - Real-time audio in NixOS 
