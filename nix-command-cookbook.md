@@ -11,3 +11,6 @@ nix-repl> "${xorg.libXtst}"
 $ nix-build '<nixpkgs>' --no-build-output -A xorg.libXtst
 /nix/store/nlpnx21yjdjx2ii7ln4kcmbm0x1vy7w9-libXtst-1.2.3
 ```
+
+### See also
+[Garbage-collection](https://github.com/nixos-users/wiki/wiki/Garbage-collection)
