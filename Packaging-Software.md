@@ -1,3 +1,4 @@
+A good start for packaging your first piece if software is the [Quickstart Chapter in the nixpkgs manual](http://nixos.org/nixpkgs/manual/#chap-quick-start)
 ## Software built with Autotools
 Add `autoreconfHook` to `buildInputs` to automatically build software which uses `automake` and `autoconf`:
 ```
