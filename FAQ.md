@@ -169,7 +169,7 @@ There are many ways, one is the following:
 2) Install all specified packages using this command:
 
 ```bash
-$ nix-env -i userPackages -f '<nixpkgs>'
+$ nix-env -iA userPackages -f '<nixpkgs>'
 ```
 
 Now you can add and remove packages from the `paths` list and rerun nix-env to update your user local packages.
