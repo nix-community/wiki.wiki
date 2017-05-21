@@ -16,5 +16,7 @@
 - [@LnL7's NixOS docker config](https://github.com/LnL7/nix-docker)
 - [@bennofs's NixOS config](https://github.com/bennofs/etc-nixos)
 - [@pSub's NixOS/Nixpkgs/NixOps config](https://github.com/pSub/configs)
+- [Rhodecode](https://code.rhodecode.com/rhodecode-enterprise-ce/files/tip/) is using Nix for building it's Python VCS server
+- [IOHK](https://github.com/input-output-hk/iohk-nixops), blockchain startup, open-sources it's NixOps infrastructure.
 - [nixos-hardware](https://github.com/NixOS/nixos-hardware) - NixOS code snippets for dedicated hardware
 - [nixpkgs-mozilla](https://github.com/mozilla/nixpkgs-mozilla) - Overlay for firefox-dev and gecko packages
