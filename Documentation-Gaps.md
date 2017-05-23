@@ -10,6 +10,12 @@ I've noticed that several members of the community seem to know answers to these
 
 http://nixos.org/nixpkgs/manual/#ssec-setup-hooks enumerates projects that provide them. I think they're scripts that get run in dependent derivations during `$stdenv/setup`
 
+> **Answer:**
+> 
+> Mostly yes. Some of them [are automatically enabled by default](https://github.com/NixOS/nixpkgs/blob/c3b2c5bf77f9d437b4656f0244bcdf2ab8d0102c/pkgs/stdenv/generic/default.nix#L101-L111). Others you can enable on-demand, by adding them to your `buildInputs` &mdash; e.g. `buildInputs = [ makeWrapper ];` (to find the "proper" name for this use, you must go [top-level hunting](https://search.nix.gsc.io/?q=makeWrapper%20%3D&i=nope&files=&repos=)). Then they may auto-inject some steps into build phases (e.g. [`pkgconfig`](https://github.com/NixOS/nixpkgs/blob/0e9e77750818f40303c72ad658b3dca299591e4f/pkgs/development/tools/misc/pkgconfig/default.nix#L8) or autoconf), or allow you to use some useful scripts during build easily (e.g. `makeWrapper` &mdash; see [wrapProgram](https://github.com/NixOS/nixpkgs/blob/0e9e77750818f40303c72ad658b3dca299591e4f/pkgs/build-support/setup-hooks/make-wrapper.sh#L130) and [makeWrapper](https://github.com/NixOS/nixpkgs/blob/0e9e77750818f40303c72ad658b3dca299591e4f/pkgs/build-support/setup-hooks/make-wrapper.sh#L1) docs for details, then [grep in nixpkgs](https://search.nix.gsc.io/?q=wrapProgram&i=nope&files=&repos=) for numerous usage examples).
+
+https://github.com/NixOS/nixpkgs/tree/master/pkgs/build-support/setup-hooks
+
 ## What's the relationship between `nix-env` and `buildEnv`
 
 AFAICT, `nix-env` somehow assembles a `buildEnv` expression and the realization of that expression becomes a profile, somehow.
