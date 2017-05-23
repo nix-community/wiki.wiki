@@ -19,3 +19,7 @@ http://nixos.org/nixpkgs/manual/#ssec-setup-hooks enumerates projects that provi
 ## What's the relationship between `nix-env` and `buildEnv`
 
 AFAICT, `nix-env` somehow assembles a `buildEnv` expression and the realization of that expression becomes a profile, somehow.
+
+## How to add a new cross-compilation target/platform?
+
+Creating a new `crossSystem` requires many parameters, which are severely undocumented. The official manual only glances over how to use cross compilation for pre-existing platforms, but not how to define new platforms.
