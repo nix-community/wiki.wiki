@@ -392,7 +392,7 @@ It is possible to have multiple nix-channels simultaneously. To add the unstable
 with the specifier `unstable`,
 
 ```
-nix-channel --add https://nixos.org/channels/nixos-unstable unstable
+sudo nix-channel --add https://nixos.org/channels/nixos-unstable unstable
 ```
 
 After updating the channel
