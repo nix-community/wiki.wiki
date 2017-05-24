@@ -385,3 +385,31 @@ If you want to enable unfree packages system-wide, then set in your `/etc/nixos/
   nixpkgs.config.allowUnfree = true;
 }
 ```
+
+## How can I install a package from unstable while remaining on the stable channel?
+
+It is possible to have multiple nix-channels simultaneously. To add the unstable channel
+with the specifier `unstable`,
+
+```
+nix-channel --add https://nixos.org/channels/nixos-unstable unstable
+```
+
+After updating the channel
+
+```
+sudo nix-channel --update unstable
+```
+
+queries via `nix-env` (or `nox`) will show packages from both `stable` and `unstable`.
+Use this to install unstable packages into your user environment. To do the same
+in `configuration.nix`, use
+
+```
+{ config, pkgs, ... }:
+let
+  unstable = import <nixos-unstable> {};
+in {
+  environment.systemPackages = [ unstable.PACKAGE_NAME ];
+}
+```
