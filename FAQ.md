@@ -402,8 +402,8 @@ sudo nix-channel --update unstable
 ```
 
 queries via `nix-env` (or `nox`) will show packages from both `stable` and `unstable`.
-Use this to install unstable packages into your user environment. To do the same
-in `configuration.nix`, use
+Use this to install unstable packages into your user environment. The following snippet shows
+how this can be done in `configuration.nix`
 
 ```
 { config, pkgs, ... }:
