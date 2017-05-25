@@ -63,3 +63,6 @@ You can mount your own images similar to hetzner, see the [official netcup docum
 #### scaleways
 #### ...
 
+## Install NixOS on special hardware
+
+Blog post how to install NixOS on a [Dell 9560](http://grahamc.com/blog/nixos-on-dell-9560)
