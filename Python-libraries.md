@@ -15,4 +15,3 @@ a change to library is necessary or an update is made, it is recommend to move t
 
 # External Documentation
 * [Python user guide in nixpkgs manual](https://nixos.org/nixpkgs/manual/#python)
-* [Python on nix by Frederik Rietdijk](https://media.readthedocs.org/pdf/python-on-nix/latest/python-on-nix.pdf)
