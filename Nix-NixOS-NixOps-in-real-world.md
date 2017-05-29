@@ -1,1 +1,0 @@
-[moved](https://github.com/nixos-users/wiki/wiki/Configs)
