@@ -4,7 +4,6 @@
 * [NixOS](NixOS)
 * [Frequently asked questions](FAQ)
 * [Installation guide](Installation-guide)
-* [General recommendations](General-recommendations)
 * [List of applications](List-of-applications)
 
 ## Our [community](http://nixos.org/nixos/community.html)
