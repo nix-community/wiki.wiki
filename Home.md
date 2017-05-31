@@ -11,3 +11,6 @@
 * IRC: [#nixos](irc://irc.freenode.net/nixos) on freenode
 * Bugtracker: [Nixpkgs](https://github.com/NixOS/nixpkgs/issues)
 * See also [Get involved](Get-Involved)
+
+## The wiki
+* Search the wiki: [wikisearch.krebsco.de](https://wikisearch.krebsco.de/)
