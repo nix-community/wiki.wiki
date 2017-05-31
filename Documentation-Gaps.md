@@ -20,13 +20,11 @@ http://nixos.org/nixpkgs/manual/#ssec-setup-hooks enumerates projects that provi
 
 AFAICT, `nix-env` somehow assembles a `buildEnv` expression and the realization of that expression becomes a profile, somehow.
 
-1: https://github.com/NixOS/nix/blob/215b70f51e5abd350c9b7db656aedac9d96d0046/src/nix-env/user-env.cc#L108
+1. [**nix**/user-env/]( https://github.com/NixOS/nix/blob/215b70f51e5abd350c9b7db656aedac9d96d0046/src/nix-env/user-env.cc#L108 )
+2. [**nix**/corepkgs/buildenv.nix](https://github.com/NixOS/nix/blob/master/corepkgs/buildenv.nix)
+3. [**nix**/src/buildenv/](https://github.com/NixOS/nix/tree/master/src/buildenv)
 
-2: https://github.com/NixOS/nix/blob/master/corepkgs/buildenv.nix
-
-3: https://github.com/NixOS/nix/tree/master/src/buildenv
-
-#1 loads the nix file in #2 and uses it to merge everything together, and #2 uses a copy of #3 that was compiled when nix got built
+**#1** loads the nix file in **#2** and uses it to merge everything together, and **#2** uses a copy of **#3** that was compiled when nix got built
 
 ## How to add a new cross-compilation target/platform?
 
