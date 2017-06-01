@@ -16,7 +16,15 @@ $ nix-build '<nixpkgs>' --no-build-output -A xorg.libXtst
 ### Building statically linked packages
 
 ```bash
-nix-build -E 'with (import ./. {}); (curl.override { stdenv = makeStaticLibraries stdenv;}).out'
+$ nix-build -E 'with (import ./. {}); (curl.override { stdenv = makeStaticLibraries stdenv;}).out'
+```
+
+### Rebuild a package with debug symbols
+
+```bash
+$ nix-build -E 'with import <nixpkgs> {}; enableDebugging st'
+$ file result/bin/st
+result/bin/st: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /nix/store/f111ij1fc83965m48bf2zqgiaq88fqv5-glibc-2.25/lib/ld-linux-x86-64.so.2, for GNU/Linux 2.6.32, not stripped, with debug_info
 ```
 
 ## Debug a package build
