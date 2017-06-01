@@ -1,9 +1,9 @@
-## Enable Dnscrypt
-
-Usually dns is not encrypted and unauthenticated by default. 
+Usually DNS is not encrypted and unauthenticated by default. 
 Some countries or provider may change the result of domain resolution.
-The following snippet will enable dnscrypt and set it as the default
-system resolver.
+
+# Enable DNSCrypt
+
+The following snippet will enable DNSCrypt and set it as the default system resolver.
 
 ```nix
 { # configuration.nix
@@ -15,8 +15,6 @@ system resolver.
     # or setup your own.
     #resolverName = "cs-de";
   };
-  networking.extraResolvconfConf = ''
-    name_servers='127.0.0.1'
-  '';
+  networking.nameservers = ["127.0.0.1"];
 }
 ```
