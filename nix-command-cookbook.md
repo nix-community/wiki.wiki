@@ -12,6 +12,43 @@ $ nix-build '<nixpkgs>' --no-build-output -A xorg.libXtst
 /nix/store/nlpnx21yjdjx2ii7ln4kcmbm0x1vy7w9-libXtst-1.2.3
 ```
 
+## Build nixos from nixpkgs repo
+
+The following snippet will build the system from a git checkout:
+
+```bash
+nixos-rebuild -I nixpkgs=/path/to/nixpkgs switch
+```
+
+This method can be used when testing nixos services for a pull request to nixpkgs.
+
+Building nixos from a git is an alternative to using nix channels and set up permanent following this [blog article](http://anderspapitto.com/posts/2015-11-01-nixos-with-local-nixpkgs-checkout.html). 
+It has a couple of advantages over nixpkgs as it allows back-porting of packages/changes to stable versions
+as well as applying customization.
+
+## Building a service as a VM (for testing)
+
+While `nixos-rebuild build-vm` allows to build a vm out of the current system configuration, there is a more light-weight alternative when only a single service needs to be tested.
+
+Given the following configuration:
+
+```nix
+# vm.nix
+{ lib, config, ... }:                                                                                                  
+{                                                                                                                                      
+  services.tor.enable = true;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+  users.users.root.initialPassword = "root";                                                                                           
+}
+```
+
+a vm can be build using the following command:
+
+```bash
+$ nixos-rebuild -I nixpkgs=/path/to/nixpkgs -I nixos-config=./vm.nix build-vm
+```
+
+where `-I nixpkgs=/path/to/nixpkgs` is optionally depending whether the vm should be build from git checkout or a channel. 
+
 ## Customizing Packages
 ### Building statically linked packages
 
