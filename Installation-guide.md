@@ -58,10 +58,11 @@ Hetzner provides an [interface](https://wiki.hetzner.de/index.php/LARA/en#Instal
 On Digitalocean the project [nixos-infect](https://github.com/elitak/nixos-infect) can be used to transform an existing installation into NixOS. This method will be also used in [NixOps](https://nixos.org/nixops/manual/#sec-deploying-to-digital-ocean).
 #### Netcup
 You can mount your own images similar to hetzner, see the [official netcup documentation](https://www.netcup-wiki.de/wiki/Server_Control_Panel_%28SCP%29#Eigene_DVDs).
-
+#### Linode
+The installation is pretty straightforward, but it involves some bootstrapping using Linode's tools. See [the guide of Tom Doggett]( https://gist.github.com/nocoolnametom/a359624afce4278f16e2760fe65468cc )
 #### CloudAtCost
 #### scaleways
-#### ...
+#### <your vps provider here>
 
 ## Special hardware
 
