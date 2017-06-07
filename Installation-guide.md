@@ -46,7 +46,7 @@ nixos-17.09.git.158ec57-x86_64-linux.iso
 Not all providers allow to upload own images or provide NixOS images for installation. However there are a few
 ways to install NixOS anyhow.
 
-[nixos-in-place](https://github.com/jeaye/nixos-in-place) is a generic approach, to install NixOS from an existing Linux.
+[nixos-in-place](https://github.com/jeaye/nixos-in-place) and [nixos-infect](https://github.com/elitak/nixos-infect) are generic approaches to install NixOS from an existing Linux.
 
 A different approach is to build an kexec-based image to start the installer from an booted linux as shown in this [repo](https://github.com/cleverca22/nix-tests/tree/master/kexec)
 
