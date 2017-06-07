@@ -113,5 +113,14 @@ $ checkPhase
 # edit...
 ```
 
+## Nix store on NFS
+A single-user can be also over NFS (common in HPC clusters) to share package over the networks.
+The only requirement is to also pass `local_lock=flock` or `local_lock=all` as mount option.
+Example entry in `fstab`:
+
+```
+<host_or_ip>/nix /nix nfs nofail,x-systemd.device-timeout=4,local_lock=all 0 0
+```
+
 ### See also
 [Garbage-collection](https://github.com/nixos-users/wiki/wiki/Garbage-collection)
