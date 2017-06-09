@@ -3,8 +3,8 @@
 ```nix
 {
   hardware.pulseaudio = {
-      enable = true;
-      package = pkgs.pulseaudioFull;
+    enable = true;
+    package = pkgs.pulseaudioFull;
   };
   hardware.bluetooth.enable = true;
 }
@@ -35,4 +35,3 @@ $ bluetoothctl
 ```
 I've then played some audio and opened configured PulseAudio using pavucontrol.
 I changed the headset profile to "High Fidelity Playback (A2DP Sink)" for decent audio quality.
- 
