@@ -115,4 +115,5 @@ $ checkPhase
 
 ### See also
 [Nix store on NFS](https://github.com/nixos-users/wiki/wiki/NFS#nix-store-on-nfs)
+
 [Garbage-collection](https://github.com/nixos-users/wiki/wiki/Garbage-collection)
