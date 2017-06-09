@@ -4,6 +4,7 @@
 * [Official nix Manual](https://nixos.org/nix/manual/)
 * [Official NixOS Manual](https://nixos.org/nixos/manual/)
 * [Official Nixpkgs Manual](https://nixos.org/nixpkgs/manual/)
+* [Old Wiki converted to markdown](https://github.com/zimbatm/nixos-wiki-test)
 
 # News
 * [planet.nixos.org](http://planet.nixos.org/) - Aggregator for blogs related to nix/nixOS
