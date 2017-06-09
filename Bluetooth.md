@@ -35,3 +35,6 @@ $ bluetoothctl
 ```
 I've then played some audio and opened configured PulseAudio using pavucontrol.
 I changed the headset profile to "High Fidelity Playback (A2DP Sink)" for decent audio quality.
+
+## How-Tos
+* [scripting pulseaudio,bluetooth and jack]( http://anderspapitto.com/posts/2016-11-07-scripting_pulseaudio_bluetooth_jack.html )
