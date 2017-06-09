@@ -54,26 +54,7 @@ Next we have to tell nix how we want to export these and to whom:
 
 Here I export all my bound shares to 2 local IPs. For various flags, you can check the [Gentoo wiki NFSv4 article](https://wiki.gentoo.org/wiki/NFSv4#Server) which has a nice coverage.
 
-Remember that you can always use
-
-```
-$ nixos-option
-```
-
-to check what's available.
-
-```console
-$ nixos-option services.nfs.server
-This attribute set contains:
-createMountPoints
-enable
-exports
-hostName
-lockdPort
-mountdPort
-nproc
-statdPort
-```
+Other options are available on the [NixOS option page](https://nixos.org/nixos/options.html#nfs) or via the `nixos-option` command
 
 Please remember that NixOS by default has a firewall turned on! Add rules to allow NFS traffic or switch it off if you don't need it.
 
