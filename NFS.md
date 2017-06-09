@@ -1,5 +1,4 @@
-Server
-------
+## Server
 
 The setup is very similar as it would be done in regular config file. I will use my setup as an example.
 
@@ -58,8 +57,7 @@ Other options are available on the [NixOS option page](https://nixos.org/nixos/o
 
 Please remember that NixOS by default has a firewall turned on! Add rules to allow NFS traffic or switch it off if you don't need it.
 
-Client
-------
+## Client
 
 Setting up the client is very easy. To follow from the server example, say I want to mount the now exposed *tomoyo* share on another box, call it *server*, to */mnt/tomoyo*.
 
@@ -86,3 +84,12 @@ If you experience trouble with NFS mounts failing on boot because the network is
 ```
 
 That way, the NFS mount action won't actually be performed until the first time the mountpoint is accessed.
+
+# Nix store on NFS
+
+In a single-user setup (**not on Nixos**) the nix store can be also exported over NFS (common in HPC clusters) to share package over the networks. The only requirement is to also pass `local_lock=flock` or `local_lock=all` as mount option to allow the nix packages to take locks on modifications.
+Example entry in `fstab`:
+
+```
+<host_or_ip>/nix /nix nfs nofail,x-systemd.device-timeout=4,local_lock=all 0 0
+```
