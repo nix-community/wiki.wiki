@@ -70,7 +70,7 @@ To debug long running builds it can be annoying to start over from scratch again
 It is also possible to build packages in a interactive shell instead using `nix-shell`. In a nix-shell
 all the [build phases](https://nixos.org/releases/nixpkgs/nixpkgs-0.12/manual/#ssec-stdenv-phases)
 of a package build (from `stdenv.mkDeriviation`) are available as shell functions.
-In the following an example session is show to fix the failing test suite of the rust compiler:
+In the following an example session is shown how to fix the failing test suite of the rust compiler:
 
 ```bash
 $ nix-shell -A rustc
