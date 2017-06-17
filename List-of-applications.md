@@ -16,6 +16,7 @@ People do cool stuff with nix, this is an non-exhaustive overview sorted by name
 * [nix-upgrade-scripts](https://github.com/peterhoeg/nix-upgrade-scripts)
 * [nixops-manager](https://github.com/grafted-in/nixops-manager)
 * [narfuse](https://github.com/taktoa/narfuse)
+* [nix-home-manager](https://github.com/rycee/home-manager)
 * [nix-home](https://github.com/sheenobu/nix-home)
 
 # Continuous Integrations
