@@ -29,3 +29,7 @@ AFAICT, `nix-env` somehow assembles a `buildEnv` expression and the realization 
 ## How to add a new cross-compilation target/platform?
 
 Creating a new `crossSystem` requires many parameters, which are severely undocumented. The official manual only glances over how to use cross compilation for pre-existing platforms, but not how to define new platforms.
+
+## Does nix support binary grafting like guix?
+
+In nixpkgs there is [replace-dependency](https://github.com/NixOS/nixpkgs/blob/master/pkgs/build-support/replace-dependency.nix ) which provides this functionality but it is neither used nor explicitly documented as of right now (2017-06-22).
