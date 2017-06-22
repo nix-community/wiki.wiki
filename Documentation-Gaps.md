@@ -37,4 +37,4 @@ Grafting in guix is the concept ofr replacing a dependency in a package without 
 In nixpkgs there is [replace-dependency](https://github.com/NixOS/nixpkgs/blob/master/pkgs/build-support/replace-dependency.nix ) which provides this functionality but it is neither used nor explicitly documented as of right now (2017-06-22).
 
 > **Answer:**
-> There is an open [pull request](https://github.com/NixOS/nixpkgs/pull/10851/) and [blog article](https://theshortlog.com/2016/10/01/Nix-security-updates-update/) to implement security features
+> There is an open [pull request](https://github.com/NixOS/nixpkgs/pull/10851/) and [blog article](https://theshortlog.com/2016/10/01/Nix-security-updates-update/) to implement security updates
