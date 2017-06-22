@@ -49,3 +49,11 @@ Fixed by adding `wrapGAppsHook` to buildInputs:
 ```
 Sample PR in nixpkgs:
 * [networkmanagerapplet](https://github.com/NixOS/nixpkgs/pull/24617/files)
+
+***
+
+For packaged python libs: `ImportError: libstdc++.so.6: cannot open shared object file: No such file`
+
+Solution:
+According to the IRC, add `${stdenv.cc.cc.lib}/lib/libstdc++.so.6` to the search path.
+
