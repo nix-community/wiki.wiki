@@ -413,3 +413,7 @@ in {
   environment.systemPackages = [ unstable.PACKAGE_NAME ];
 }
 ```
+
+# What is the origin of the name `Nix`
+> The name `Nix` is derived from the Dutch word *niks*, meaning *nothing*;build actions do not see anything that has not been explicitly declared as an input
+>> [Nix: A Safe and Policy-Free System for Software Deployment, page 2]( https://pdfs.semanticscholar.org/5fd8/8f89bd8738816e62808a1b7fb12d3ab14a2f.pdf )
