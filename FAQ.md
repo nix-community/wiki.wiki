@@ -385,6 +385,10 @@ If you want to enable unfree packages system-wide, then set in your `/etc/nixos/
   nixpkgs.config.allowUnfree = true;
 }
 ```
+For temporary allowing unfree packages you can set the environment variable `NIXPKGS_ALLOW_UNFREE`, e.g.
+```bash
+NIXPKGS_ALLOW_UNFREE=1 nix-env ...
+```
 
 ## How can I install a package from unstable while remaining on the stable channel?
 
