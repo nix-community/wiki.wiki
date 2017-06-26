@@ -80,11 +80,11 @@ The following is specific to bcc or cmake in general:
 (so you need to adapt the workflow depending on the project, you hack on)
 
 ```console
-mkdir build
-cd build
+$ mkdir build
+$ cd build
 # cmakeFlags is also defined in the bcc package. autotools based projects might defined $configureFlags
-eval cmake $cmakeFlags ..
-make
+$ eval cmake $cmakeFlags ..
+$ make
 ```
 
 ## Customizing Packages
