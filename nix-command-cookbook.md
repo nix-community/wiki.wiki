@@ -17,7 +17,7 @@ $ nix-build '<nixpkgs>' --no-build-output -A xorg.libXtst
 The following snippet will build the system from a git checkout:
 
 ```console
-nixos-rebuild -I nixpkgs=/path/to/nixpkgs switch
+$ nixos-rebuild -I nixpkgs=/path/to/nixpkgs switch
 ```
 
 This method can be used when testing nixos services for a pull request to nixpkgs.
