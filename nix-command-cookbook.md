@@ -1,7 +1,7 @@
 ## Working with the nix store
 ### Get the store path for a package
 
-```bash
+```console
 $ nix-repl
 nix-repl> :l <nixpkgs>
 Added 7486 variables.
@@ -16,7 +16,7 @@ $ nix-build '<nixpkgs>' --no-build-output -A xorg.libXtst
 
 The following snippet will build the system from a git checkout:
 
-```bash
+```console
 nixos-rebuild -I nixpkgs=/path/to/nixpkgs switch
 ```
 
@@ -43,25 +43,25 @@ Given the following configuration:
 
 a vm can be build using the following command:
 
-```bash
+```console
 $ nixos-rebuild -I nixpkgs=/path/to/nixpkgs -I nixos-config=./vm.nix build-vm
 ```
 
 where `-I nixpkgs=/path/to/nixpkgs` is optionally depending whether the vm should be build from git checkout or a channel. 
 
-## Use package as a build environment
+## Reuse a package as a build environment
 As packages already contains all build dependencies, they can be reused to a build environment quickly.
 In the following a setup for the cmake-based project [bcc](https://github.com/iovisor/bcc) is shown.
 After obtaining the source:
 
-```
+```console
 $ git clone https://github.com/iovisor/bcc.git
 $ cd bcc
 ```
 
 Add the following `default.nix` to the project:
 
-```
+```nix
 with import <nixpkgs> {};
 linuxPackages.bcc.overrideDerivation (old: {
   # overrideDerivation allows it to specify additional dependencies
@@ -71,7 +71,7 @@ linuxPackages.bcc.overrideDerivation (old: {
 
 To initiate the build environment run `nix-shell` in the project root directory
 
-```
+```console
 # this will download add development dependencies and set up the environment so build tools will find them.
 $ nix-shell
 ```
@@ -79,7 +79,7 @@ $ nix-shell
 The following is specific to bcc or cmake in general:
 (so you need to adapt the workflow depending on the project, you hack on)
 
-```
+```console
 mkdir build
 cd build
 # cmakeFlags is also defined in the bcc package. autotools based projects might defined $configureFlags
