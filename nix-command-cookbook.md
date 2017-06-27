@@ -26,6 +26,12 @@ Building nixos from a git is an alternative to using nix channels and set up per
 It has a couple of advantages over nixpkgs as it allows back-porting of packages/changes to stable versions
 as well as applying customization.
 
+Use the following command to build directly from a particular branch of a repo in github:
+
+```console
+$ nixos-rebuild -I nixpkgs=https://github.com/nixcloud/nixpkgs/archive/release-17.03.tar.gz switch
+```
+
 ## Building a service as a VM (for testing)
 
 While `nixos-rebuild build-vm` allows to build a vm out of the current system configuration, there is a more light-weight alternative when only a single service needs to be tested.
