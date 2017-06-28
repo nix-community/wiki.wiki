@@ -25,6 +25,7 @@ Host configuration for specific use cases.
 
 - [@akavel's Nixpkgs config](https://github.com/akavel/nix-config)
 - [@pSub's Nixpkgs config](https://github.com/pSub/configs/blob/master/nix/.config/nixpkgs/config.nix)
+- [@matthewbauer's Nixpkgs config](https://github.com/matthewbauer/nixpkgs-config)
 
 # NixOps configuration
 
