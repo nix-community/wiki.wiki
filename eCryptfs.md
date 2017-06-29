@@ -1,4 +1,5 @@
-[eCryptfs](http://ecryptfs.org/) is a cryptographic filesystem encrypting each file individually. Add those to you `environment.systemPackages`:
+[eCryptfs](http://ecryptfs.org/) is a cryptographic filesystem encrypting each file individually. 
+To install `ecryptfs` add the following to `environment.systemPackages`:
 
 ```nix
 {
@@ -11,7 +12,7 @@
 
 `ecryptfs-helper` contains utilities to facilitate e.g. encrypting your home folder, mounting it as user, and data recovery.
 
-To encrypt your home folder, read e.g. `man ecryptfs-setup-private`.
+`man ecryptfs-setup-private` describes how to encrypt your home folder.
 
 To automatically mount your private folder on login with `PAM`, add this to your `config`:
 
