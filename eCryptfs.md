@@ -8,6 +8,6 @@
 
 To encrypt your home folder, read e.g. `man ecryptfs-setup-private`.
 
-To automatically mount your private folder on login with `PAM`, add this to your config:
+To automatically mount your private folder on login with `PAM`, add this to your `config`:
 
     security.pam.enableEcryptfs = true;
