@@ -2,6 +2,7 @@ An **alphabetically sorted list** of different configuration repositories by the
 # NixOS configuration
 Host configuration for specific use cases.
 
+- [@jwiegley's NixOS config](https://github.com/jwiegley/nix-config)
 - [@areina's NixOS config](https://github.com/areina/nixos-config)
 - [@barrucadu's NixOS config](https://github.com/barrucadu/nixfiles)
 - [@bennofs's NixOS config](https://github.com/bennofs/etc-nixos)
