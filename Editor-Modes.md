@@ -1,7 +1,9 @@
 This is a list of editor modes for Nix syntax.
 
 - Emacs
-  - [nix-mode](https://github.com/matthewbauer/nix-mode)
+  - [nix-mode official](https://github.com/NixOS/nix/blob/master/misc/emacs/nix-mode.el) available in [melpa](https://melpa.org/)
+  - [@matthewbauer's nix-mode](https://github.com/matthewbauer/nix-mode)
+  - [@marsam's nix-mode](https://github.com/emacs-pe/nix-mode)
   - [nix-buffer](https://github.com/shlevy/nix-buffer)
 - Vim
   - [vim-nix](https://github.com/LnL7/vim-nix)
