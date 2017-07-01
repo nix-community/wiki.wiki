@@ -7,6 +7,21 @@ This is a list of editor modes for Nix syntax.
   - [nix-buffer](https://github.com/shlevy/nix-buffer)
 - Vim
   - [vim-nix](https://github.com/LnL7/vim-nix)
+
+Usage:
+```nix
+{ # /etc/nixos/configuration.nix
+  environment.systemPackages = [
+    (pkgs.vim_configurable.customize {                                                                                                                                                                                                     
+      name = "vim";                                                                                                                                                                                                                                                                                                                                 
+      vimrcConfig.packages.nixbundle = with pkgs.vimPlugins; {                                                                                                                                                                                                                                                                                                                                                                                                     
+        start = [ vim-nix ]; # load plugin on startup                                                                                                                                                                                                                                      
+      };                                                                                                                                                                                                                                        
+    })
+  ];
+}
+```
+
 - IntelliJ IDEA
   - [nix-idea](https://github.com/NixOS/nix-idea)
 - Eclipse
