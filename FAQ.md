@@ -21,7 +21,7 @@ to use are a bit different, e.g. because the interpreter needs to be wrapped to
 have some additional environment variables passed to it. The manual has [a
 section](https://nixos.org/nixpkgs/manual/#chap-language-support) on the subject.
 
-If you have a lot of depdencies, you may want to write a nix expression that
+If you have a lot of dependencies, you may want to write a nix expression that
 includes your dependencies so that you can simply use `nix-shell`
 rather than writing out each dependency every time or keeping your development
 environment in your shell history. A minimal example looks like this:
