@@ -19,7 +19,7 @@ myscript-package = pkgs.stdenv.mkDerivation {
     (pkgs.python36.withPackages (pythonPackages: with pythonPackages; [
       consul
       six
-      requests2
+      requests
     ]))
   ];
   unpackPhase = ":";
