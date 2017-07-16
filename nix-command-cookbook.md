@@ -12,6 +12,32 @@ $ nix-build '<nixpkgs>' --no-build-output -A xorg.libXtst
 /nix/store/nlpnx21yjdjx2ii7ln4kcmbm0x1vy7w9-libXtst-1.2.3
 ```
 
+### Adding files to the store
+
+It is sometimes necessary to add files to the store manually.
+This is particularly the case with packages that cannot be downloaded automatically,
+for example, proprietary software packages.
+For most files, it is sufficient to run:
+
+```console
+$ nix-store --add-fixed sha256 /path/to/file
+```
+
+Unfortunately, `nix-store` will try to load the entire file into memory,
+which will fail if the file size exceeds available memory.
+If we have root access, we can copy the file to the store ourselves:
+
+```console
+$ sudo unshare -m bash  # open a shell as root in a private mount namespace
+$ largefile=/path/to/file
+$ hash=$(nix-hash --type sha256 --flat --base32 $largefile)  # sha256 hash of the file
+$ storepath=$(nix-store --print-fixed-path sha256 $hash $(basename $largefile))  # destination path in the store
+$ mount -o remount,rw /nix/store  # remount the store in read/write mode (only for this session)
+$ cp $largefile $storepath  # copy the file
+$ printf "$storepath\n\n0\n" | nix-store --register-validity --reregister  # register the file in the Nix database
+$ exit  # exit to the original shell where /nix/store is still mounted read-only
+```
+
 ## Build nixos from nixpkgs repo
 
 The following snippet will build the system from a git checkout:
