@@ -2,7 +2,7 @@
 
 ## Compile go program with static compile flags
 
-If `go build -ldflags "-s -w -linkmode external -extldflags -static"` fails on NixOS, telling cannot find `-lpthread` and cannot find `-lc` - it's because the linker can't find static glibc to link with. You need to have glibc.static in your environment (and have CFLAGS/LDFLAGS adjusted accordingly).
+If `go build -ldflags "-s -w -linkmode external -extldflags -static"` fails on NixOS, with the error message `cannot find `-lpthread` and `cannot find -lc` - it is because the linker cannot find static glibc to link with. You need to have glibc.static in your environment (and have CFLAGS/LDFLAGS adjusted accordingly).
 
 One way to achieve this is to have something like the following as `shell.nix` and run the compilation in a nix-shell:
 
