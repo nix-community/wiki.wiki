@@ -79,7 +79,13 @@ a vm can be build using the following command:
 $ nixos-rebuild -I nixpkgs=/path/to/nixpkgs -I nixos-config=./vm.nix build-vm
 ```
 
-where `-I nixpkgs=/path/to/nixpkgs` is optionally depending whether the vm should be build from git checkout or a channel. 
+where `-I nixpkgs=/path/to/nixpkgs` is optionally depending whether the vm should be build from git checkout or a channel.
+
+On non-nixos (linux) systems the following command can be used instead:
+
+```console
+nix-build '<nixpkgs/nixos>' -A vm -k -I nixos-config=./vm-test.nix
+```
 
 ## Reuse a package as a build environment
 As packages already contains all build dependencies, they can be reused to a build environment quickly.
