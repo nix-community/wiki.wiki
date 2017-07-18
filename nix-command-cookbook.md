@@ -84,7 +84,7 @@ where `-I nixpkgs=/path/to/nixpkgs` is optionally depending whether the vm shoul
 On non-nixos (linux) systems the following command can be used instead:
 
 ```console
-nix-build '<nixpkgs/nixos>' -A vm -k -I nixos-config=./vm-test.nix
+nix-build '<nixpkgs/nixos>' -A vm -k -I nixos-config=./vm.nix
 ```
 
 ## Reuse a package as a build environment
