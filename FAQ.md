@@ -27,6 +27,7 @@ rather than writing out each dependency every time or keeping your development
 environment in your shell history. A minimal example looks like this:
 
 ```nix
+# default.nix
 with import <nixpkgs> {};
 stdenv.mkDerivation {
     name = "dev-environment"; # Probably put a more meaningful name here
