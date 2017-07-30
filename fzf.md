@@ -2,7 +2,7 @@
 
 # Shell extensions
 
-fzf provide additional key bindings (CTRL-T, CTRL-R, and ALT-C) for shells
+fzf provides additional key bindings (CTRL-T, CTRL-R, and ALT-C) for shells
 
 First install `fzf` in your profile, then use one of the following methods:
 
