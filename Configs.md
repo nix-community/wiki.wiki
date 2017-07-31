@@ -6,6 +6,7 @@ Host configuration for specific use cases.
 - [@areina's NixOS config](https://github.com/areina/nixos-config)
 - [@barrucadu's NixOS config](https://github.com/barrucadu/nixfiles)
 - [@bennofs's NixOS config](https://github.com/bennofs/etc-nixos)
+- [@davidak's NixOS config](https://github.com/davidak/nixos-config)
 - [@headcounter's NixOps config](https://github.com/headcounter/deployment)
 - [@mogria's NixOS config](https://github.com/mogria/nixos-config)
 - [@mxjessie's NixOS config](https://github.com/mxjessie/nixos-configs)
