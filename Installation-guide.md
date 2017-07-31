@@ -61,7 +61,8 @@ You can mount your own images similar to hetzner, see the [official netcup docum
 #### Linode
 The installation is pretty straightforward, but it involves some bootstrapping using Linode's tools. See [the guide of Tom Doggett]( https://gist.github.com/nocoolnametom/a359624afce4278f16e2760fe65468cc )
 #### CloudAtCost
-#### scaleways
+#### Scaleway
+The `kexec` method above works well, but bear in mind it only works with the 'virtual' class of servers, as they run under a hypervisor which attaches the disks before the kernel boots. The 'bare-metal' servers rely on a special Linux kernel booting to attach network `/dev/nbdX` drives which works only with Scaleway supplied images.
 #### <your vps provider here>
 
 ## Special hardware
