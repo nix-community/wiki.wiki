@@ -64,17 +64,25 @@ A different approach is to build an kexec-based image to start the installer fro
 
 ### Installation Stories
 Add the code you needed to run in order to deploy NixOS at $provider .
+
 #### Hetzner
 Hetzner provides an [interface](https://wiki.hetzner.de/index.php/LARA/en#Installing_an_OS) to upload your own ISO-images. However you may want to build your own iso-image, which has openssh with ssh keys due the lack of a remote console. An easier method to install NixOS on Hetzner, is to use the existing integration into [NixOps](https://nixos.org/nixops/manual/#idm140737318364240)
+
 #### Digitalocean
 On Digitalocean the project [nixos-infect](https://github.com/elitak/nixos-infect) can be used to transform an existing installation into NixOS. This method will be also used in [NixOps](https://nixos.org/nixops/manual/#sec-deploying-to-digital-ocean).
+
 #### Netcup
 You can mount your own images similar to hetzner, see the [official netcup documentation](https://www.netcup-wiki.de/wiki/Server_Control_Panel_%28SCP%29#Eigene_DVDs).
+
 #### Linode
-The installation is pretty straightforward, but it involves some bootstrapping using Linode's tools. See [the guide of Tom Doggett]( https://gist.github.com/nocoolnametom/a359624afce4278f16e2760fe65468cc )
+NixOS is official supported by Linode. Up to date documentation can be obtained from their [manual](https://www.linode.com/docs/tools-reference/custom-kernels-distros/install-nixos-on-linode)
+
 #### CloudAtCost
+
 #### Scaleway
-The `kexec` method above works well, but bear in mind it only works with the 'virtual' class of servers, as they run under a hypervisor which attaches the disks before the kernel boots. The 'bare-metal' servers rely on a special Linux kernel booting to attach network `/dev/nbdX` drives which works only with Scaleway supplied images.
+The `kexec` method above works well, but bear in mind it only works with the 'virtual' class of servers, as they run under a hypervisor which attaches the disks before the kernel boots. The 'bare-metal' servers rely on a special Linux kernel booting to attach network `/dev/nbdX` drives which works only with Scaleway supplied 
+images.
+
 #### <your vps provider here>
 
 ## Special hardware
