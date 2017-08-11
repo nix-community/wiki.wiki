@@ -26,17 +26,19 @@ It allows to specify a custom `configuration.nix` which is used to build the ima
      "ssh-ed25519 AaAeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee username@host"
    ];
 
-   ## The following snippet is useful, when static ip addresses are required
-   #networking.useDHCP = false;
-   #networking.usePredictableInterfaceNames = false;
-   #systemd.network.enable = true;
-   #environment.etc."systemd/network/eth0.network".text = ''
-   #  [Match]
-   #  Name = eth0
-   #  [Network]
-   #  Address = 64.137.201.46/24
-   #  Gateway = 64.137.201.1
-   #'';
+   ## The following snippet is useful, when static ip addresses are required,
+   ## e.g. for VPS installation
+   #
+   #networking = {
+   #  usePredictableInterfaceNames = false;
+   #  interfaces.eth0.ip4 = [{
+   #    address = "64.137.201.46";
+   #    prefixLength = 24;
+   #  }];
+   #  defaultGateway = "64.137.201.1";
+   #  nameServers = [ "8.8.8.8" ];
+   #};
+
 }
 ```
 
