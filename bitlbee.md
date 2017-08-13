@@ -1,6 +1,10 @@
-## Basics
+[BitlBee](https://en.wikipedia.org/wiki/BitlBee) is a gateway (daemon / client) for IRC.
+
+## Basic configuration
+
 Configure bitlbee as a service running, with plugins enabled. All options `nixos-option services.bitlbee`.
-```
+
+```nix
 services.bitlbee = {
   enable = true;
   plugins = [
@@ -9,5 +13,8 @@ services.bitlbee = {
   ];
 }
 ```
+
+
 ## Enable libpurple plugins for bitlbee
+
 **PLEASE SHARE YOUR KNOWLEDGE HERE**
