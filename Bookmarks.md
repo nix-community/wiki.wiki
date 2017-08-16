@@ -27,7 +27,7 @@
 
 # Cookbooks
 
-* [Domen's Nix Cookbook](http://nix-cookbook.readthedocs.io] - A community initiative, by Domen Kožar
+* [Domen's Nix Cookbook](http://nix-cookbook.readthedocs.io) - A community initiative, by Domen Kožar
 * [Susan's Nix cookbook](http://funops.co/nix-cookbook/) - a concise cookbook with comparisons to more familiar tools and commands, by Susan Potter
 
 ### Talks
