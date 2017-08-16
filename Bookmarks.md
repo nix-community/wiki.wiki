@@ -22,7 +22,7 @@
 
 # Tutorials
 
-* [Interactive Tour of Nix](https://nixcloud.io/tour) by Joachim Schiele and Paul Seitz
+* [Interactive Tour of Nix](https://nixcloud.io/tour) - an interactive tutorial of the Nix Expression Language by Joachim Schiele and Paul Seitz
 * [Nix shell workshop](https://github.com/nixcloud/nix-shell-workshop)
 
 # Cookbooks
