@@ -27,3 +27,7 @@ To enable the gimp plugin you also need to manually create a symlink:
 ## Non-root scanning
 
 It seems like you might need to add group scanner to users which should be allowed to use scanner. 
+
+## List of scanner firmware files
+
+* [Agfa Snapscan e40](https://sites.google.com/site/rameyarnaud/media/books/agfa-scanners-with-linux)
