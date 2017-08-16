@@ -3,8 +3,8 @@
 ## The distribution
 * [NixOS](NixOS)
 * [Frequently asked questions](FAQ)
-* [Installation guide](Installation-guide)
-* [List of applications](List-of-applications)
+* [[Installation guide]]
+* [[Applications]]
 
 ## Our [community](http://nixos.org/nixos/community.html)
 * Mailing list: [nix-devel](https://groups.google.com/forum/#!forum/nix-devel)
