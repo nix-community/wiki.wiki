@@ -126,6 +126,52 @@ $ make
 ```
 
 ## Customizing Packages
+
+### Upgrading individual packages to a different channel
+
+One can track multiple channels on NixOS simultaneously, and then declaratively change packages from the default channel to another one. 
+
+For example one can have both the unstable and stable channels on system root:
+
+    $ sudo nix-channel --list
+    nixos https://nixos.org/channels/nixos-17.03
+    nixos-unstable https://nixos.org/channels/nixos-unstable
+
+and the following in `configuration.nix`:
+
+    nixpkgs.config = 
+    {
+        # Allow proprietary packages
+        allowUnfree = true;
+
+        # Create an alias for the unstable channel
+        packageOverrides = pkgs: 
+        {
+            unstable = import <nixos-unstable> 
+                { 
+                    # pass the nixpkgs config to the unstable alias
+                    # to ensure `allowUnfree = true;` is propagated:
+                    config = config.nixpkgs.config; 
+                };
+        };
+    };
+
+which allows you to switch particular packages to the unstable channel:
+
+    environment = 
+    {
+        systemPackages = 
+            with pkgs; 
+            [
+                ddate
+                devilspie2
+                evince
+                unstable.google-chrome
+                ...
+                zsh
+	    ]; 
+    };
+
 ### Building statically linked packages
 
 ```bash
