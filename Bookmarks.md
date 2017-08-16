@@ -32,4 +32,4 @@
 
 ### Talks
 
-* https://media.ccc.de/c/nixcon2015 produced and hosted by the CCC Video Operation Center
+* [Nixcon 2015 Talks](https://media.ccc.de/c/nixcon2015) produced and hosted by the CCC Video Operation Center
