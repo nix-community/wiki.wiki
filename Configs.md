@@ -8,6 +8,7 @@ Host configuration for specific use cases.
 - [@bennofs's NixOS config](https://github.com/bennofs/etc-nixos)
 - [@davidak's NixOS config](https://github.com/davidak/nixos-config)
 - [@headcounter's NixOps config](https://github.com/headcounter/deployment)
+- [@ixxie's NixOS config](https://github.com/ixxie/fluxstack)
 - [@mogria's NixOS config](https://github.com/mogria/nixos-config)
 - [@mxjessie's NixOS config](https://github.com/mxjessie/nixos-configs)
 - [@netcave's NixOS config](https://github.com/netcave/nix-files)
