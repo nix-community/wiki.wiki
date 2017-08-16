@@ -28,6 +28,21 @@ To enable the gimp plugin you also need to manually create a symlink:
 
 It seems like you might need to add group scanner to users which should be allowed to use scanner. 
 
+## Enable Network Scanning
+As of right now ( 2017-08-16 ) the sane backend does not support overriding according to the [nixpkgs issue #17411](https://github.com/NixOS/nixpkgs/issues/17411 ). The workaround for this is to download the [sane-extra-config.nix of michaelrus]( https://raw.githubusercontent.com/michalrus/dotfiles/d943be3089aa436e07cea5f22d829402936a9229/.nixos-config.symlink/modules/sane-extra-config.nix ), put it into `/etc/nixos/sane-extra-config.nix` and use it in your `configuration.nix` via:
+```nix
+{ ... }:{
+ imports = [
+  ./sane-extra-config.nix
+ ];
+ ...
+ hardware.sane.extraConfig."magicolor" = ''
+   net 10.0.0.30 0x2098
+ ''; # magicolor 1690mf
+}
+```
+
 ## List of scanner firmware files
 
 * [Agfa Snapscan e40](https://sites.google.com/site/rameyarnaud/media/books/agfa-scanners-with-linux)
+
