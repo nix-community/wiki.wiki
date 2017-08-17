@@ -1,3 +1,5 @@
+[Search](https://wikisearch.krebsco.de/)
+
 [[Home]]
 
 [[Bookmarks]]
