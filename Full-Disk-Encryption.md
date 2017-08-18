@@ -8,7 +8,7 @@ Sometimes it is necessary to boot a system without needing an Keyboard and
 Monitor. You will create a secret key, add it to a key slot and put it onto an
 usb stick.
 
-```bash
+```shell
 dd if=/dev/urandom of=hdd.key bs=4096 count=1
 cryptsetup luksAddKey /dev/sda1 ./hdd.key
 ```
@@ -21,13 +21,16 @@ Then add the following configuration to your `configuration.nix`:
 
 ```nix
 {
+  ...
+
   boot.initrd.luks.devices = [
   { name = "luksroot";
-    device = "/dev/disk/by-id/<disk-name>-part2"
+    device = "/dev/disk/by-id/<disk-name>-part2";
     allowDiscards = true;
     keyFileSize = 4096;
     # pinning to /dev/disk/by-id/usbkey works
     keyFile = "/dev/sdb";
+  };
 }
 ```
 
@@ -42,6 +45,9 @@ let
   PRIMARYUSBID = "b501f1b9-7714-472c-988f-3c997f146a17";
   BACKUPUSBID = "b501f1b9-7714-472c-988f-3c997f146a18";
 in {
+
+  ...
+
   # Kernel modules needed for mounting USB VFAT devices in initrd stage
   boot.initrd.kernelModules = ["uas" "usbcore" "usb_storage" "vfat" "nls_cp437" "nls_iso8859_1"];
 
