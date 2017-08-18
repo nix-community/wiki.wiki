@@ -21,7 +21,7 @@ Then add the following configuration to your `configuration.nix`:
 
 ```nix
 {
-  ...
+  "..."
 
   boot.initrd.luks.devices = [
   { name = "luksroot";
@@ -30,7 +30,7 @@ Then add the following configuration to your `configuration.nix`:
     keyFileSize = 4096;
     # pinning to /dev/disk/by-id/usbkey works
     keyFile = "/dev/sdb";
-  };
+  }];
 }
 ```
 
@@ -46,7 +46,7 @@ let
   BACKUPUSBID = "b501f1b9-7714-472c-988f-3c997f146a18";
 in {
 
-  ...
+  "..."
 
   # Kernel modules needed for mounting USB VFAT devices in initrd stage
   boot.initrd.kernelModules = ["uas" "usbcore" "usb_storage" "vfat" "nls_cp437" "nls_iso8859_1"];
