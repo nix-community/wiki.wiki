@@ -24,13 +24,15 @@ Then add the following configuration to your `configuration.nix`:
   "..."
 
   boot.initrd.luks.devices = [
-  { name = "luksroot";
-    device = "/dev/disk/by-id/<disk-name>-part2";
-    allowDiscards = true;
-    keyFileSize = 4096;
-    # pinning to /dev/disk/by-id/usbkey works
-    keyFile = "/dev/sdb";
-  }];
+    { 
+      name = "luksroot";
+      device = "/dev/disk/by-id/<disk-name>-part2";
+      allowDiscards = true;
+      keyFileSize = 4096;
+      # pinning to /dev/disk/by-id/usbkey works
+      keyFile = "/dev/sdb";
+    }
+  ];
 }
 ```
 
@@ -60,8 +62,7 @@ in {
 
   boot.initrd.luks.devices."crypted" = {
     keyFile = "/key/keyfile";
-    preLVM = false; # If this is true the decryption is attempted before
-the postDeviceCommands can run
+    preLVM = false; # If this is true the decryption is attempted before the postDeviceCommands can run
   };
 }
 ```
