@@ -45,5 +45,5 @@ As of right now ( 2017-08-16 ) the sane backend does not support overriding acco
 ## List of scanner firmware files
 
 * [Agfa Snapscan e40](https://sites.google.com/site/rameyarnaud/media/books/agfa-scanners-with-linux)
-* [Misc Agfa Snapscan](https://download.tuxfamily.org/xcfaudio/) [IPFS mirror](https://ipfs.io/ipfs/QmZJ2SfpfYUAS23TujhcdLpTox1SW3Dw3MoCej9GAfs4ya)
+* [Misc Agfa Snapscan](https://download.tuxfamily.org/xcfaudio/) | [IPFS mirror](https://ipfs.io/ipfs/QmZJ2SfpfYUAS23TujhcdLpTox1SW3Dw3MoCej9GAfs4ya)
 
