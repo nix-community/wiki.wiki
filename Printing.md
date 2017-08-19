@@ -7,6 +7,7 @@ Add to `configuration.nix`:
 
 Replace `YOUR_DRIVER` with the driver of your printer. The driver is a regular derivation but should be added to `services.printing.drivers`, _not_ `environment.systemPackages`. [Search](https://nixos.org/nixos/packages.html) for eg. "print driver".
 
+* Some printers might be supported by the built-in CUPS drivers
 * HP: `hplip` or `hplipWithPlugin` depending on your [exact model](http://hplipopensource.com/hplip-web/supported_devices/index.html): Find your model and "continue". Then search for "Driver plug-in" in the page.
 
 Then `nixos-rebuild switch`. This install and starts CUPS.
