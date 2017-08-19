@@ -30,7 +30,7 @@ Add to `configuration.nix`
     services.avahi.publish.userServices = true;
     
     services.printing.browsing = true;
-    services.printing.listenAddresses = [ "*:631" ]; # Not 100% sure this is needed
+    services.printing.listenAddresses = [ "*:631" ]; # Not 100% sure this is needed and you might want to restrict to the local network
     services.printing.defaultShared = true; # If you want
 
     networking.firewall.allowedUDPPorts = [ 631 ];
