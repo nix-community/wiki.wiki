@@ -56,3 +56,4 @@ See https://wiki.archlinux.org/index.php/CUPS/Printer_sharing#Sharing_via_IPP fo
 ### Sources
 - [How to properly setup a shared (home) printer? #13901](https://github.com/NixOS/nixpkgs/issues/13901)
 - [Arch wiki - Printer sharing](https://wiki.archlinux.org/index.php/CUPS/Printer_sharing)
+- [Little Printing/CUPS Documentation for Configuration as a Print Server #23993](https://github.com/NixOS/nixpkgs/issues/23993)
