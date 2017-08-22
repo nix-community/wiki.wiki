@@ -1,6 +1,6 @@
 # Welcome to the unofficial NixOS Wiki!
 
-**UPDATE: We are migrating the wiki content to mediawiki! New address: https://nixos.wiki/**
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 
 ## The distribution
 * [NixOS](NixOS)
