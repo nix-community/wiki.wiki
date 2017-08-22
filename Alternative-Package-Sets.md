@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 ## nixpkgs replacements
 This is a list of [Nixpkgs](https://github.com/nixos/nixpkgs) alternatives.
 

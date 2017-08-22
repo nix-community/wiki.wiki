@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 If you are a new Nix adept and want to package some new software, you will benefit from reading existing Nix package descriptions. The more you read, the faster you'll do your package. I've even based a "Generic Algorithm on Doing Packaging Using Existing Knowledge" on this fact.
 
 ##### NOTE1: If you have time, [read Nix Pills](http://nix-cookbook.readthedocs.io/en/latest/nix-pills.html) first

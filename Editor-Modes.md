@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 This is a list of editor modes for Nix syntax.
 
 - Emacs

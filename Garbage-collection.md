@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 A problem with NixOS, I've run into multiple time, is lack of space on `/` device. Even if you are using Nix only occasionally, it is easy for `/nix/store` to go beyond 50G.
 
 Here are generic notes on how to not run out of space too often. I assume you already know about `nix-collect-garbage` and do care about used disk space.

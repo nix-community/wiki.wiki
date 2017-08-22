@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 # MBR + Grub
 When using MBR on your disk then you can configure grub chain-loading:
 ```

@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 ## Server
 
 The setup is very similar as it would be done in regular config file. I will use my setup as an example.

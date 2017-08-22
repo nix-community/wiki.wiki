@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 People do cool stuff with nix, this is an non-exhaustive overview sorted by name, not relevance.
 
 * [nix-bundle](https://github.com/matthewbauer/nix-bundle) - package Nix attributes into single-file executables.

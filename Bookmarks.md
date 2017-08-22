@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 # Documentation
 
 * [Nix Pills](http://nix-cookbook.readthedocs.io/en/latest/nix-pills.html) - series of blog post about Nix/Nixpkgs internals

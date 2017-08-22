@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 
 # Language-specific Package Helpers
 The official overview can be found in the [nixpkgs manual]( http://nixos.org/nixpkgs/manual/#chap-language-support )

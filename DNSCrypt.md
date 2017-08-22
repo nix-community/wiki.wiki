@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 Usually DNS is not encrypted and unauthenticated by default. 
 Some countries or provider may change the result of domain resolution.
 

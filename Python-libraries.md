@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 ## Contribution guidelines
 
 According to the [official guidelines](https://nixos.org/nixpkgs/manual/#contributing-guidelines) for python

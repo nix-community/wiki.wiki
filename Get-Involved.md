@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 This article describes how you can get involved in the NixOS ecosystem. Besides
 this wiki entry there is also the [official Community Information Website of NixOS](https://nixos.org/nixos/community.html).
 

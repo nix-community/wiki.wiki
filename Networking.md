@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 This site provides snippets for configuring your network *just right* for the
 use case you are looking for. All configuration is for `configuration.nix`
 

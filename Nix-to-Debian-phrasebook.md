@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 | Task               | Ubuntu                     | NixOS (system-wide and root) | NixOS (user) and Nix in general |
 |--------------------|----------------------------|------------------------------|--------------------------------|
 | Install a package  | ```sudo apt-get install emacs``` | In /etc/nixos/configuration.nix: ```systemPackages = with pkgs; [ <other packages...> emacs ];``` | ```nix-env -iA nixpkgs.emacs``` |

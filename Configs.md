@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 An **alphabetically sorted list** of different configuration repositories by the community members
 # NixOS configuration
 Host configuration for specific use cases.

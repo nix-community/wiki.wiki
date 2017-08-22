@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 ## For Emacs
 
 The following creates an Emacs with a custom module, which configures nXML for the NixOS / Nixpkgs docbook codebase:

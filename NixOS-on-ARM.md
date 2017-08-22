@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 ## Introduction
 Note: Everything on this page is work-in-progress and not totally tested yet!
 

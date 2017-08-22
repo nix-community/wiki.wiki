@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 [BitlBee](https://en.wikipedia.org/wiki/BitlBee) is a gateway (daemon / client) for IRC.
 
 ## Basic configuration

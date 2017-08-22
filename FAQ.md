@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 Frequently asked questions and common newcomer trouble should be put here so that we can point to this page instead of answering the same question over and over again.
 
 http://unix.stackexchange.com/questions/tagged/nixos can also be used for questions.

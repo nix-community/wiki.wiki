@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 A good start for packaging your first piece if software is the [Quickstart Chapter in the nixpkgs manual](http://nixos.org/nixpkgs/manual/#chap-quick-start)
 
 ## Build software with Autotools

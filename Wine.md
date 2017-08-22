@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 ## Both 32bit and 64bit Support
 The default wine package only supports 32bit apps, 
 to make it work with 64bit as well you have to override the wineBuild option

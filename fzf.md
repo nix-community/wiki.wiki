@@ -1,3 +1,4 @@
+**UPDATE: We have migrated the wiki content to mediawiki! New address: https://nixos.wiki/**
 [fzf](https://github.com/junegunn/fzf) is a general-purpose command-line fuzzy finder.
 
 # Shell extensions
